@@ -164,6 +164,8 @@ export type SettledHonorariumRow = HonorariumRow & {
   tax: number;
   stamp: number;
   net: number;
+  questions?: number | undefined;
+  scripts?: number | undefined;
 };
 
 export function settleHonorariumRow(row: HonorariumRow): SettledHonorariumRow {
@@ -328,18 +330,24 @@ export function computeVoucherHonorariumBreakdown(
   );
 
   const qsRows = sections.qs
-    ? qsList.map((r) =>
-        settleHonorariumRow({
-          id: str(r["id"]),
-          name: str(r["name"]),
-          designation: str(r["designation"]),
-          amount: questionScriptAmount(
-            { questions: r["questions"], scripts: r["scripts"] },
-            questionRate,
-            scriptRate,
-          ),
-        }),
-      )
+    ? qsList.map((r) => {
+        const questions = nonNegativeNumber(r["questions"]);
+        const evaluatedScripts = questions * nonNegativeNumber(r["scripts"]);
+        return {
+          ...settleHonorariumRow({
+            id: str(r["id"]),
+            name: str(r["name"]),
+            designation: str(r["designation"]),
+            amount: questionScriptAmount(
+              { questions: r["questions"], scripts: r["scripts"] },
+              questionRate,
+              scriptRate,
+            ),
+          }),
+          questions,
+          scripts: evaluatedScripts,
+        };
+      })
     : [];
 
   const totalAdminPercent = adminList.reduce((acc, a) => acc + nonNegativeNumber(a["percent"]), 0);

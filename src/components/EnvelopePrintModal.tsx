@@ -5,14 +5,17 @@ import {
   buildCombinedAutoSumEnvelopes,
   buildDefaultEnvelope,
   buildEnvelopePrintHtml,
+  calculateEnvelopeBreakdownTotals,
   calculateEnvelopeTotal,
   extractCombinedExamGroups,
   formatEnvelopeAmount,
+  formatEnvelopeCount,
   linesToTextarea,
   makeExamSessionGroupKey,
   nextEnvelopeUid,
   parseEnvelopeAmount,
   parseEnvelopeLines,
+  resolveEnvelopeRowBreakdown,
   type ActiveVoucherMergeInput,
   type CombinedExamSessionGroup,
   type EnvelopeData,
@@ -36,6 +39,25 @@ interface EnvelopePrintModalProps {
 
 type EnvelopeMode = "single" | "combined";
 
+function feeRowFromRecipientOption(label: string, opt: EnvelopeRecipientOption): EnvelopeFeeRow {
+  const net = opt.defaultAmount !== undefined ? opt.defaultAmount : 0;
+  const gross = opt.defaultGross !== undefined ? opt.defaultGross : net;
+  const tax = opt.defaultTax !== undefined ? opt.defaultTax : 0;
+  const stamp = opt.defaultStamp !== undefined ? opt.defaultStamp : 0;
+  const q = opt.defaultQuestions !== undefined ? opt.defaultQuestions : 0;
+  const s = opt.defaultScripts !== undefined ? opt.defaultScripts : 0;
+  return {
+    id: nextEnvelopeUid("row"),
+    label,
+    amount: String(net),
+    questions: q > 0 ? String(q) : "",
+    scripts: s > 0 ? String(s) : "",
+    grossAmount: String(gross),
+    taxAmount: String(tax),
+    stampAmount: String(stamp),
+  };
+}
+
 function createInitialEnvelopes(
   examName?: string,
   orgInfo?: EnvelopeOrgInfo,
@@ -45,12 +67,7 @@ function createInitialEnvelopes(
   const firstRecipient = recipientOptions?.[0];
   if (firstRecipient) {
     const feeRows: EnvelopeFeeRow[] = [
-      {
-        id: nextEnvelopeUid("row"),
-        label: (defaultFeeLabel ?? "").trim() || "নির্বাচনী",
-        amount:
-          firstRecipient.defaultAmount !== undefined ? String(firstRecipient.defaultAmount) : "0",
-      },
+      feeRowFromRecipientOption((defaultFeeLabel ?? "").trim() || "নির্বাচনী", firstRecipient),
     ];
     return [
       buildDefaultEnvelope({
@@ -58,6 +75,7 @@ function createInitialEnvelopes(
         orgInfo,
         recipientLines: firstRecipient.recipientLines,
         feeRows,
+        showDetailedColumns: true,
       }),
     ];
   }
@@ -66,6 +84,7 @@ function createInitialEnvelopes(
     buildDefaultEnvelope({
       examName,
       orgInfo,
+      showDetailedColumns: true,
     }),
   ];
 }
@@ -265,11 +284,18 @@ export function EnvelopePrintModal({
   const validPreviewRows = useMemo(() => {
     if (!activeEnvelope) return [];
     return activeEnvelope.feeRows.filter(
-      (r) => r.label.trim().length > 0 || parseEnvelopeAmount(r.amount) !== 0,
+      (r) =>
+        r.label.trim().length > 0 ||
+        parseEnvelopeAmount(r.amount) !== 0 ||
+        parseEnvelopeAmount(r.grossAmount ?? "") !== 0,
     );
   }, [activeEnvelope]);
 
   const activeTotal = useMemo(() => calculateEnvelopeTotal(validPreviewRows), [validPreviewRows]);
+  const activeBreakdownTotals = useMemo(
+    () => calculateEnvelopeBreakdownTotals(validPreviewRows),
+    [validPreviewRows],
+  );
 
   if (!open || !activeEnvelope) return null;
 
@@ -302,6 +328,7 @@ export function EnvelopePrintModal({
         id: nextEnvelopeUid("row"),
       })),
       showFeeTable: activeEnvelope.showFeeTable,
+      showDetailedColumns: activeEnvelope.showDetailedColumns,
     });
     cloned.leftLines = [...activeEnvelope.leftLines];
     setEnvelopes((prev) => {
@@ -329,14 +356,9 @@ export function EnvelopePrintModal({
         examName,
         orgInfo,
         recipientLines: opt.recipientLines,
-        feeRows: [
-          {
-            id: nextEnvelopeUid("row"),
-            label: feeLabel,
-            amount: opt.defaultAmount !== undefined ? String(opt.defaultAmount) : "0",
-          },
-        ],
+        feeRows: [feeRowFromRecipientOption(feeLabel, opt)],
         showFeeTable: true,
+        showDetailedColumns: activeEnvelope.showDetailedColumns ?? true,
       });
       if (activeEnvelope.leftLines.length > 0) {
         env.leftLines = [...activeEnvelope.leftLines];
@@ -352,20 +374,13 @@ export function EnvelopePrintModal({
     const opt = recipientOptions.find((o) => o.id === optionId);
     if (!opt) return;
     updateActiveEnvelope((prev) => {
+      const feeLabel =
+        prev.feeRows[0]?.label.trim() || (defaultFeeLabel ?? "").trim() || "নির্বাচনী";
+      const mappedRow = feeRowFromRecipientOption(feeLabel, opt);
       const nextRows =
         prev.feeRows.length > 0
-          ? prev.feeRows.map((r, i) =>
-              i === 0 && opt.defaultAmount !== undefined
-                ? { ...r, amount: String(opt.defaultAmount) }
-                : r,
-            )
-          : [
-              {
-                id: nextEnvelopeUid("row"),
-                label: (defaultFeeLabel ?? "").trim() || "নির্বাচনী",
-                amount: opt.defaultAmount !== undefined ? String(opt.defaultAmount) : "0",
-              },
-            ];
+          ? prev.feeRows.map((r, i) => (i === 0 ? { ...mappedRow, id: r.id } : r))
+          : [mappedRow];
       return {
         ...prev,
         recipientLines: [...opt.recipientLines],
@@ -378,14 +393,41 @@ export function EnvelopePrintModal({
     updateActiveEnvelope((prev) => ({
       ...prev,
       showFeeTable: true,
-      feeRows: [...prev.feeRows, { id: nextEnvelopeUid("row"), label: "", amount: "" }],
+      feeRows: [
+        ...prev.feeRows,
+        {
+          id: nextEnvelopeUid("row"),
+          label: "",
+          amount: "",
+          questions: "",
+          scripts: "",
+          grossAmount: "",
+          taxAmount: "",
+          stampAmount: "",
+        },
+      ],
     }));
   };
 
-  const handleUpdateFeeRow = (rowId: string, patch: Partial<EnvelopeFeeRow>) => {
+  const handleUpdateFeeRow = (
+    rowId: string,
+    patch: Partial<EnvelopeFeeRow>,
+    recomputeNet = false,
+  ) => {
     updateActiveEnvelope((prev) => ({
       ...prev,
-      feeRows: prev.feeRows.map((r) => (r.id === rowId ? { ...r, ...patch } : r)),
+      feeRows: prev.feeRows.map((r) => {
+        if (r.id !== rowId) return r;
+        const nextRow = { ...r, ...patch };
+        if (recomputeNet) {
+          const gross = parseEnvelopeAmount(nextRow.grossAmount ?? "");
+          const tax = parseEnvelopeAmount(nextRow.taxAmount ?? "");
+          const stamp = parseEnvelopeAmount(nextRow.stampAmount ?? "");
+          const computedNet = Math.max(0, Math.round((gross - tax - stamp) * 100) / 100);
+          nextRow.amount = String(computedNet);
+        }
+        return nextRow;
+      }),
     }));
   };
 
@@ -996,37 +1038,157 @@ export function EnvelopePrintModal({
               </div>
 
               {activeEnvelope.showFeeTable && (
-                <div className="space-y-1.5">
+                <div className="space-y-2">
+                  <label className="inline-flex items-center gap-2 text-[11px] font-medium text-muted-foreground cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={activeEnvelope.showDetailedColumns !== false}
+                      onChange={(e) =>
+                        updateActiveEnvelope((prev) => ({
+                          ...prev,
+                          showDetailedColumns: e.target.checked,
+                        }))
+                      }
+                      className="rounded border-input accent-primary"
+                    />
+                    <span>বিস্তারিত কলাম (প্রশ্ন, খাতা, মোট, কর, স্ট্যাম্প, নীট)</span>
+                  </label>
+
                   {activeEnvelope.feeRows.map((row) => (
-                    <div key={row.id} className="flex items-center gap-1.5">
-                      <input
-                        type="text"
-                        value={row.label}
-                        onChange={(e) => handleUpdateFeeRow(row.id, { label: e.target.value })}
-                        placeholder="বিবরণ (যেমন: নির্বাচনী)"
-                        className="flex-1 min-w-0 rounded border border-input bg-card px-2 py-1 text-xs"
-                      />
-                      <input
-                        type="text"
-                        value={row.amount}
-                        onChange={(e) => handleUpdateFeeRow(row.id, { amount: e.target.value })}
-                        placeholder="টাকা (৭৩৭)"
-                        className="w-24 rounded border border-input bg-card px-2 py-1 text-xs text-right"
-                      />
-                      <button
-                        type="button"
-                        onClick={() => handleRemoveFeeRow(row.id)}
-                        className="px-2 py-1 text-xs text-destructive hover:bg-destructive/10 rounded cursor-pointer"
-                        title="সারি মুছুন"
-                      >
-                        ✕
-                      </button>
+                    <div
+                      key={row.id}
+                      className="rounded-md border border-border/80 bg-card/80 p-2 space-y-1.5"
+                    >
+                      <div className="flex items-center gap-1.5">
+                        <input
+                          type="text"
+                          value={row.label}
+                          onChange={(e) => handleUpdateFeeRow(row.id, { label: e.target.value })}
+                          placeholder="বিবরণ (যেমন: নির্বাচনী)"
+                          className="flex-1 min-w-0 rounded border border-input bg-card px-2 py-1 text-xs font-medium"
+                        />
+                        {activeEnvelope.showDetailedColumns === false && (
+                          <input
+                            type="text"
+                            value={row.amount}
+                            onChange={(e) => handleUpdateFeeRow(row.id, { amount: e.target.value })}
+                            placeholder="নীট টাকা"
+                            className="w-24 rounded border border-input bg-card px-2 py-1 text-xs text-right"
+                          />
+                        )}
+                        <button
+                          type="button"
+                          onClick={() => handleRemoveFeeRow(row.id)}
+                          className="px-2 py-1 text-xs text-destructive hover:bg-destructive/10 rounded cursor-pointer"
+                          title="সারি মুছুন"
+                        >
+                          ✕
+                        </button>
+                      </div>
+
+                      {activeEnvelope.showDetailedColumns !== false && (
+                        <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+                          <label className="block">
+                            <span className="block text-[10px] text-muted-foreground">প্রশ্ন</span>
+                            <input
+                              type="text"
+                              value={row.questions ?? ""}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { questions: e.target.value })
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-input bg-background px-1.5 py-0.5 text-[11px] text-center"
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="block text-[10px] text-muted-foreground">খাতা</span>
+                            <input
+                              type="text"
+                              value={row.scripts ?? ""}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { scripts: e.target.value })
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-input bg-background px-1.5 py-0.5 text-[11px] text-center"
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="block text-[10px] text-muted-foreground">মোট</span>
+                            <input
+                              type="text"
+                              value={row.grossAmount ?? ""}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { grossAmount: e.target.value }, true)
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-input bg-background px-1.5 py-0.5 text-[11px] text-right"
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="block text-[10px] text-muted-foreground">কর</span>
+                            <input
+                              type="text"
+                              value={row.taxAmount ?? ""}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { taxAmount: e.target.value }, true)
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-input bg-background px-1.5 py-0.5 text-[11px] text-right"
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="block text-[10px] text-muted-foreground">
+                              স্ট্যাম্প
+                            </span>
+                            <input
+                              type="text"
+                              value={row.stampAmount ?? ""}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { stampAmount: e.target.value }, true)
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-input bg-background px-1.5 py-0.5 text-[11px] text-right"
+                            />
+                          </label>
+                          <label className="block">
+                            <span className="block text-[10px] font-semibold text-primary">
+                              নীট
+                            </span>
+                            <input
+                              type="text"
+                              value={row.amount}
+                              onChange={(e) =>
+                                handleUpdateFeeRow(row.id, { amount: e.target.value })
+                              }
+                              placeholder="০"
+                              className="w-full rounded border border-primary/50 bg-background px-1.5 py-0.5 text-[11px] text-right font-semibold"
+                            />
+                          </label>
+                        </div>
+                      )}
                     </div>
                   ))}
 
-                  <div className="flex items-center justify-between pt-1.5 border-t border-border/70 text-xs font-semibold">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-border/70 text-xs font-semibold">
                     <span>সর্বমোট (স্বয়ংক্রিয়):</span>
-                    <span className="text-primary">{formatEnvelopeAmount(activeTotal)}</span>
+                    {activeEnvelope.showDetailedColumns !== false ? (
+                      <div className="flex flex-wrap items-center gap-2 text-[11px]">
+                        <span className="text-muted-foreground">
+                          মোট {formatEnvelopeAmount(activeBreakdownTotals.gross)}
+                        </span>
+                        <span className="text-muted-foreground">
+                          কর {formatEnvelopeAmount(activeBreakdownTotals.tax)}
+                        </span>
+                        <span className="text-muted-foreground">
+                          স্ট্যাম্প {formatEnvelopeAmount(activeBreakdownTotals.stamp)}
+                        </span>
+                        <span className="text-primary font-bold">
+                          নীট {formatEnvelopeAmount(activeBreakdownTotals.net)}
+                        </span>
+                      </div>
+                    ) : (
+                      <span className="text-primary">{formatEnvelopeAmount(activeTotal)}</span>
+                    )}
                   </div>
                 </div>
               )}
@@ -1076,6 +1238,9 @@ export function EnvelopePrintModal({
 
             {(() => {
               const isExec = layoutStyle === "executive";
+              const useDetailed = activeEnvelope.showDetailedColumns !== false;
+              const showQCol = useDetailed && activeBreakdownTotals.questions > 0;
+              const showSCol = useDetailed && activeBreakdownTotals.scripts > 0;
               const cleanLeft = activeEnvelope.leftLines.map((l) => l.trim()).filter(Boolean);
               const examLine = cleanLeft[0] ?? "";
               const deptLine = cleanLeft[1] ?? "";
@@ -1097,15 +1262,19 @@ export function EnvelopePrintModal({
                     <div
                       className="w-full flex items-center justify-between"
                       style={{
-                        padding: isExec ? "4.7cqw 8.2cqw" : "3.7cqw 8.9cqw",
-                        gap: "4.7cqw",
+                        padding: useDetailed
+                          ? "3.6cqw 4.7cqw"
+                          : isExec
+                            ? "4.4cqw 7.4cqw"
+                            : "3.7cqw 8.2cqw",
+                        gap: useDetailed ? "2.95cqw" : "4cqw",
                       }}
                     >
                       {/* Left Side */}
                       <div
                         className="text-left break-words"
                         style={{
-                          flex: "1 1 55%",
+                          flex: useDetailed ? "1 1 37%" : "1 1 55%",
                         }}
                       >
                         {isExec ? (
@@ -1187,10 +1356,18 @@ export function EnvelopePrintModal({
                       {/* Right Side */}
                       <div
                         className="flex flex-col items-center shrink-0"
-                        style={{
-                          minWidth: "26.8cqw",
-                          maxWidth: "35.2cqw",
-                        }}
+                        style={
+                          useDetailed
+                            ? {
+                                flex: "1 1 60%",
+                                minWidth: "43.5cqw",
+                                maxWidth: "54.2cqw",
+                              }
+                            : {
+                                minWidth: "26.8cqw",
+                                maxWidth: "35.2cqw",
+                              }
+                        }
                       >
                         <div
                           className="text-center"
@@ -1255,70 +1432,336 @@ export function EnvelopePrintModal({
                           )}
                         </div>
 
-                        {activeEnvelope.showFeeTable && validPreviewRows.length > 0 && (
-                          <table
-                            className="w-full border-collapse text-black"
-                            style={{
-                              border: "0.22cqw solid #000",
-                              fontSize: "1.74cqw",
-                            }}
-                          >
-                            <tbody>
-                              {validPreviewRows.map((row) => (
-                                <tr key={row.id}>
-                                  <td
-                                    className="text-left"
+                        {activeEnvelope.showFeeTable &&
+                          validPreviewRows.length > 0 &&
+                          (useDetailed ? (
+                            <table
+                              className="w-full border-collapse text-black"
+                              style={{
+                                border: "0.2cqw solid #000",
+                                fontSize: "1.38cqw",
+                              }}
+                            >
+                              <thead>
+                                <tr style={{ backgroundColor: "#f3f4f6" }}>
+                                  <th
+                                    className="text-left font-bold"
                                     style={{
-                                      border: "0.12cqw solid #000",
-                                      padding: "0.42cqw 1.1cqw",
-                                      lineHeight: 1.35,
+                                      border: "0.11cqw solid #000",
+                                      padding: "0.35cqw 0.65cqw",
+                                      whiteSpace: "nowrap",
                                     }}
                                   >
-                                    {row.label.trim() || "—"}
+                                    বিবরণ
+                                  </th>
+                                  {showQCol && (
+                                    <th
+                                      className="text-center font-bold"
+                                      style={{
+                                        border: "0.11cqw solid #000",
+                                        padding: "0.35cqw 0.55cqw",
+                                        whiteSpace: "nowrap",
+                                      }}
+                                    >
+                                      প্রশ্ন
+                                    </th>
+                                  )}
+                                  {showSCol && (
+                                    <th
+                                      className="text-center font-bold"
+                                      style={{
+                                        border: "0.11cqw solid #000",
+                                        padding: "0.35cqw 0.55cqw",
+                                        whiteSpace: "nowrap",
+                                      }}
+                                    >
+                                      খাতা
+                                    </th>
+                                  )}
+                                  <th
+                                    className="text-center font-bold"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      whiteSpace: "nowrap",
+                                    }}
+                                  >
+                                    মোট
+                                  </th>
+                                  <th
+                                    className="text-center font-bold"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      whiteSpace: "nowrap",
+                                    }}
+                                  >
+                                    কর
+                                  </th>
+                                  <th
+                                    className="text-center font-bold"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      whiteSpace: "nowrap",
+                                    }}
+                                  >
+                                    স্ট্যাম্প
+                                  </th>
+                                  <th
+                                    className="text-center font-bold"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      padding: "0.35cqw 0.65cqw",
+                                      whiteSpace: "nowrap",
+                                    }}
+                                  >
+                                    নীট
+                                  </th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                {validPreviewRows.map((row) => {
+                                  const b = resolveEnvelopeRowBreakdown(row);
+                                  return (
+                                    <tr key={row.id}>
+                                      <td
+                                        className="text-left"
+                                        style={{
+                                          border: "0.11cqw solid #000",
+                                          padding: "0.35cqw 0.65cqw",
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {row.label.trim() || "—"}
+                                      </td>
+                                      {showQCol && (
+                                        <td
+                                          className="text-center whitespace-nowrap"
+                                          style={{
+                                            border: "0.11cqw solid #000",
+                                            padding: "0.35cqw 0.55cqw",
+                                            lineHeight: 1.3,
+                                          }}
+                                        >
+                                          {formatEnvelopeCount(b.questions)}
+                                        </td>
+                                      )}
+                                      {showSCol && (
+                                        <td
+                                          className="text-center whitespace-nowrap"
+                                          style={{
+                                            border: "0.11cqw solid #000",
+                                            padding: "0.35cqw 0.55cqw",
+                                            lineHeight: 1.3,
+                                          }}
+                                        >
+                                          {formatEnvelopeCount(b.scripts)}
+                                        </td>
+                                      )}
+                                      <td
+                                        className="text-right whitespace-nowrap"
+                                        style={{
+                                          border: "0.11cqw solid #000",
+                                          padding: "0.35cqw 0.6cqw",
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {formatEnvelopeAmount(b.gross)}
+                                      </td>
+                                      <td
+                                        className="text-right whitespace-nowrap"
+                                        style={{
+                                          border: "0.11cqw solid #000",
+                                          padding: "0.35cqw 0.6cqw",
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {b.tax > 0 ? formatEnvelopeAmount(b.tax) : "—"}
+                                      </td>
+                                      <td
+                                        className="text-right whitespace-nowrap"
+                                        style={{
+                                          border: "0.11cqw solid #000",
+                                          padding: "0.35cqw 0.6cqw",
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {b.stamp > 0 ? formatEnvelopeAmount(b.stamp) : "—"}
+                                      </td>
+                                      <td
+                                        className="text-right font-bold whitespace-nowrap"
+                                        style={{
+                                          border: "0.11cqw solid #000",
+                                          padding: "0.35cqw 0.65cqw",
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {formatEnvelopeAmount(b.net)}
+                                      </td>
+                                    </tr>
+                                  );
+                                })}
+                                <tr style={isExec ? { backgroundColor: "#f3f4f6" } : undefined}>
+                                  <td
+                                    className="text-right font-bold"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      borderTop: "0.2cqw solid #000",
+                                      padding: "0.35cqw 0.65cqw",
+                                      lineHeight: 1.3,
+                                      fontSize: "1.45cqw",
+                                    }}
+                                  >
+                                    মোট
+                                  </td>
+                                  {showQCol && (
+                                    <td
+                                      className="text-center font-bold whitespace-nowrap"
+                                      style={{
+                                        border: "0.11cqw solid #000",
+                                        borderTop: "0.2cqw solid #000",
+                                        padding: "0.35cqw 0.55cqw",
+                                        lineHeight: 1.3,
+                                        fontSize: "1.45cqw",
+                                      }}
+                                    >
+                                      {formatEnvelopeCount(activeBreakdownTotals.questions)}
+                                    </td>
+                                  )}
+                                  {showSCol && (
+                                    <td
+                                      className="text-center font-bold whitespace-nowrap"
+                                      style={{
+                                        border: "0.11cqw solid #000",
+                                        borderTop: "0.2cqw solid #000",
+                                        padding: "0.35cqw 0.55cqw",
+                                        lineHeight: 1.3,
+                                        fontSize: "1.45cqw",
+                                      }}
+                                    >
+                                      {formatEnvelopeCount(activeBreakdownTotals.scripts)}
+                                    </td>
+                                  )}
+                                  <td
+                                    className="text-right font-bold whitespace-nowrap"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      borderTop: "0.2cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      lineHeight: 1.3,
+                                      fontSize: "1.45cqw",
+                                    }}
+                                  >
+                                    {formatEnvelopeAmount(activeBreakdownTotals.gross)}
                                   </td>
                                   <td
-                                    className="text-right whitespace-nowrap"
+                                    className="text-right font-bold whitespace-nowrap"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      borderTop: "0.2cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      lineHeight: 1.3,
+                                      fontSize: "1.45cqw",
+                                    }}
+                                  >
+                                    {activeBreakdownTotals.tax > 0
+                                      ? formatEnvelopeAmount(activeBreakdownTotals.tax)
+                                      : "—"}
+                                  </td>
+                                  <td
+                                    className="text-right font-bold whitespace-nowrap"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      borderTop: "0.2cqw solid #000",
+                                      padding: "0.35cqw 0.6cqw",
+                                      lineHeight: 1.3,
+                                      fontSize: "1.45cqw",
+                                    }}
+                                  >
+                                    {activeBreakdownTotals.stamp > 0
+                                      ? formatEnvelopeAmount(activeBreakdownTotals.stamp)
+                                      : "—"}
+                                  </td>
+                                  <td
+                                    className="text-right font-bold whitespace-nowrap"
+                                    style={{
+                                      border: "0.11cqw solid #000",
+                                      borderTop: "0.2cqw solid #000",
+                                      padding: "0.35cqw 0.65cqw",
+                                      lineHeight: 1.3,
+                                      fontSize: "1.45cqw",
+                                    }}
+                                  >
+                                    {formatEnvelopeAmount(activeBreakdownTotals.net)}
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          ) : (
+                            <table
+                              className="w-full border-collapse text-black"
+                              style={{
+                                border: "0.22cqw solid #000",
+                                fontSize: "1.74cqw",
+                              }}
+                            >
+                              <tbody>
+                                {validPreviewRows.map((row) => (
+                                  <tr key={row.id}>
+                                    <td
+                                      className="text-left"
+                                      style={{
+                                        border: "0.12cqw solid #000",
+                                        padding: "0.42cqw 1.1cqw",
+                                        lineHeight: 1.35,
+                                      }}
+                                    >
+                                      {row.label.trim() || "—"}
+                                    </td>
+                                    <td
+                                      className="text-right whitespace-nowrap"
+                                      style={{
+                                        border: "0.12cqw solid #000",
+                                        padding: "0.42cqw 1.1cqw",
+                                        lineHeight: 1.35,
+                                        width: "44%",
+                                      }}
+                                    >
+                                      {formatEnvelopeAmount(row.amount)}
+                                    </td>
+                                  </tr>
+                                ))}
+                                <tr style={isExec ? { backgroundColor: "#f3f4f6" } : undefined}>
+                                  <td
+                                    className="text-right font-bold"
                                     style={{
                                       border: "0.12cqw solid #000",
+                                      borderTop: "0.22cqw solid #000",
                                       padding: "0.42cqw 1.1cqw",
                                       lineHeight: 1.35,
+                                      fontSize: "1.82cqw",
+                                    }}
+                                  >
+                                    মোট
+                                  </td>
+                                  <td
+                                    className="text-right font-bold whitespace-nowrap"
+                                    style={{
+                                      border: "0.12cqw solid #000",
+                                      borderTop: "0.22cqw solid #000",
+                                      padding: "0.42cqw 1.1cqw",
+                                      lineHeight: 1.35,
+                                      fontSize: "1.82cqw",
                                       width: "44%",
                                     }}
                                   >
-                                    {formatEnvelopeAmount(row.amount)}
+                                    {formatEnvelopeAmount(activeTotal)}
                                   </td>
                                 </tr>
-                              ))}
-                              <tr style={isExec ? { backgroundColor: "#f3f4f6" } : undefined}>
-                                <td
-                                  className="text-right font-bold"
-                                  style={{
-                                    border: "0.12cqw solid #000",
-                                    borderTop: "0.22cqw solid #000",
-                                    padding: "0.42cqw 1.1cqw",
-                                    lineHeight: 1.35,
-                                    fontSize: "1.82cqw",
-                                  }}
-                                >
-                                  মোট
-                                </td>
-                                <td
-                                  className="text-right font-bold whitespace-nowrap"
-                                  style={{
-                                    border: "0.12cqw solid #000",
-                                    borderTop: "0.22cqw solid #000",
-                                    padding: "0.42cqw 1.1cqw",
-                                    lineHeight: 1.35,
-                                    fontSize: "1.82cqw",
-                                    width: "44%",
-                                  }}
-                                >
-                                  {formatEnvelopeAmount(activeTotal)}
-                                </td>
-                              </tr>
-                            </tbody>
-                          </table>
-                        )}
+                              </tbody>
+                            </table>
+                          ))}
                       </div>
                     </div>
                   </div>
