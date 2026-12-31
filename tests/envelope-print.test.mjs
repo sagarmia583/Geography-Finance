@@ -9,6 +9,7 @@ import {
   buildDefaultEnvelope,
   buildEnvelopePrintHtml,
   buildRecipientOptionsFromVoucherRows,
+  calculateEnvelopeBreakdownTotals,
   calculateEnvelopeTotal,
   defaultEnvelopeFeeLabel,
   escapeEnvelopeHtml,
@@ -88,15 +89,49 @@ test("buildEnvelopePrintHtml enforces 4.12in x 9.5in Landscape @page rules and p
   assert.match(html, /৭৩৭\/-/);
   assert.match(html, /৮০১\/-/);
   assert.match(html, /১,৫৩৮\/-/);
-  assert.match(html, /class="envelope-sheet style-executive is-last"/);
+  assert.match(html, /class="envelope-sheet style-executive has-detailed-table is-last"/);
   assert.match(html, /প্রেরক:/);
   assert.match(html, /প্রাপক/);
+  assert.match(html, /<th>প্রশ্ন<\/th>|class="col-cnt">প্রশ্ন<\/th>/);
+  assert.match(html, /খাতা/);
+  assert.match(html, /কর/);
+  assert.match(html, /স্ট্যাম্প/);
+  assert.match(html, /নীট/);
+  assert.match(html, /৮৩০\/-/);
+  assert.match(html, /৮৩\/-/);
+  assert.match(html, /১০\/-/);
   assert.match(html, /class="env-left-exam"/);
   assert.match(html, /background:\s*#f3f4f6;/);
 
   const classicHtml = buildEnvelopePrintHtml([env], { layoutStyle: "classic" });
-  assert.match(classicHtml, /class="envelope-sheet style-classic is-last"/);
+  assert.match(classicHtml, /class="envelope-sheet style-classic has-detailed-table is-last"/);
   assert.ok(!classicHtml.includes("প্রেরক:"));
+
+  const compactEnv = buildDefaultEnvelope({ showDetailedColumns: false });
+  const compactHtml = buildEnvelopePrintHtml([compactEnv]);
+  assert.ok(!compactHtml.includes('<table class="env-fee-table env-fee-table-detailed">'));
+  assert.ok(!compactHtml.includes("<th>"));
+
+  const noQnaEnv = buildDefaultEnvelope({
+    feeRows: [
+      {
+        id: "no-qna",
+        label: "প্রশাসন ও কমিটি",
+        amount: "2189.96",
+        grossAmount: "2444.40",
+        taxAmount: "244.44",
+        stampAmount: "10",
+      },
+    ],
+  });
+  const noQnaHtml = buildEnvelopePrintHtml([noQnaEnv]);
+  assert.ok(noQnaHtml.includes('<table class="env-fee-table env-fee-table-detailed">'));
+  assert.ok(!noQnaHtml.includes('<th class="col-cnt">প্রশ্ন</th>'));
+  assert.ok(!noQnaHtml.includes('<th class="col-cnt">খাতা</th>'));
+  assert.ok(noQnaHtml.includes('<th class="col-num">মোট</th>'));
+  assert.ok(noQnaHtml.includes('<th class="col-num">কর</th>'));
+  assert.ok(noQnaHtml.includes('<th class="col-num">স্ট্যাম্প</th>'));
+  assert.ok(noQnaHtml.includes('<th class="col-net">নীট</th>'));
 });
 
 test("buildEnvelopePrintHtml escapes untrusted HTML, strips unsafe baseOrigin, and toggles fee table", () => {
@@ -118,7 +153,7 @@ test("buildEnvelopePrintHtml escapes untrusted HTML, strips unsafe baseOrigin, a
   // First sheet has no table; second sheet has is-last and renders the fee table
   assert.equal((html.match(/<section class="envelope-sheet/g) ?? []).length, 2);
   assert.equal((html.match(/class="envelope-sheet[^"]*is-last"/g) ?? []).length, 1);
-  assert.equal((html.match(/<table class="env-fee-table">/g) ?? []).length, 1);
+  assert.equal((html.match(/<table class="env-fee-table/g) ?? []).length, 1);
 });
 
 test("parseEnvelopeLines & buildRecipientOptionsFromVoucherRows clean and aggregate recipients", () => {
@@ -127,15 +162,36 @@ test("parseEnvelopeLines & buildRecipientOptionsFromVoucherRows clean and aggreg
 
   const options = buildRecipientOptionsFromVoucherRows(
     [
-      { name: "জনাব আবু রাসেল মোঃ সাঈম", designation: "সহযোগী অধ্যাপক", net: 500 },
-      { name: "জনাব আবু রাসেল মোঃ সাঈম", designation: "সহযোগী অধ্যাপক", net: 237 },
-      { name: "মোঃ সোহেল রানা", designation: "প্রভাষক", net: 801 },
+      {
+        name: "জনাব আবু রাসেল মোঃ সাঈম",
+        designation: "সহযোগী অধ্যাপক",
+        questions: 1,
+        scripts: 30,
+        amount: 550,
+        tax: 40,
+        stamp: 10,
+        net: 500,
+      },
+      {
+        name: "জনাব আবু রাসেল মোঃ সাঈম",
+        designation: "সহযোগী অধ্যাপক",
+        amount: 263,
+        tax: 26,
+        stamp: 0,
+        net: 237,
+      },
+      { name: "মোঃ সোহেল রানা", designation: "প্রভাষক", amount: 901, tax: 90, stamp: 10, net: 801 },
     ],
     { dept: "ভূগোল ও পরিবেশ বিভাগ", college: "কুমুদিনী সরকারি কলেজ, টাঙ্গাইল" },
   );
 
   assert.equal(options.length, 2);
   assert.equal(options[0]?.defaultAmount, 737);
+  assert.equal(options[0]?.defaultQuestions, 1);
+  assert.equal(options[0]?.defaultScripts, 30);
+  assert.equal(options[0]?.defaultGross, 813);
+  assert.equal(options[0]?.defaultTax, 66);
+  assert.equal(options[0]?.defaultStamp, 10);
   assert.match(options[0]?.label ?? "", /৭৩৭\/-/);
   assert.deepEqual(options[1]?.recipientLines, [
     "মোঃ সোহেল রানা",
@@ -258,12 +314,28 @@ test("extractCombinedExamGroups & buildCombinedAutoSumEnvelopes merge same class
   const botanyEnv = combined.envelopes[0];
   assert.ok(botanyEnv);
   assert.deepEqual(
-    botanyEnv.feeRows.map((r) => [r.label, r.amount]),
+    botanyEnv.feeRows.map((r) => [
+      r.label,
+      r.questions,
+      r.grossAmount,
+      r.taxAmount,
+      r.stampAmount,
+      r.amount,
+    ]),
     [
-      ["নির্বাচনী", "737"],
-      ["ইনকোর্স", "800"],
+      ["নির্বাচনী", "1", "830", "83", "10", "737"],
+      ["ইনকোর্স", "1", "900", "90", "10", "800"],
     ],
   );
+  const breakdownTotals = calculateEnvelopeBreakdownTotals(botanyEnv.feeRows);
+  assert.deepEqual(breakdownTotals, {
+    questions: 2,
+    scripts: 0,
+    gross: 1730,
+    tax: 173,
+    stamp: 20,
+    net: 1537,
+  });
   assert.equal(calculateEnvelopeTotal(botanyEnv.feeRows), 1537);
   assert.equal(formatEnvelopeAmount(calculateEnvelopeTotal(botanyEnv.feeRows)), "১,৫৩৭/-");
 
