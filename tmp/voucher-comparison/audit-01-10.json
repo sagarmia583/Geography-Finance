@@ -1,0 +1,391 @@
+{
+  "scope": "Source PDF pages 1–10; side-by-side original PDF and editable native HTML",
+  "reference": "public/voucher-assets/reference.pdf",
+  "comparison": "tmp/voucher-comparison/pairs/01.jpg through 10.jpg, supplemented by enlarged PDF crops",
+  "captureNote": "The pair images precede the corrections recorded below. Root will regenerate and recapture all pages for final verification.",
+  "acceptedChanges": [
+    "Kalpurush for Bengali and Latin text, without artificial title stretching",
+    "আফ্রিদা corrected spelling",
+    "Printed voucher, memo, bill, and order serial numbers removed",
+    "Handwritten signatures and handwritten form entries are not reproduced"
+  ],
+  "correctionFiles": [
+    "scripts/voucher-reference-01-10.json",
+    "scripts/voucher-reference-01-10.css",
+    "scripts/voucher-reference-01-10.mjs"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "name": "আফ্রিদা ফটোস্ট্যাট এন্ড স্টেশনারী",
+      "status": "pass_with_accepted_changes",
+      "checks": {
+        "title": "User-requested আফ্রিদা spelling is intentional; source scan has আফিদা.",
+        "contacts": "প্রোঃ মোঃ সাইফুল ইসলাম; মোবাইল: ০১৭৫৩-১৫৫৩৭৯; কুমুদিনী কলেজ গেইট, টাঙ্গাইল। agree with source.",
+        "wording": "এখানে স্টেশনারী সামগ্রী পাওয়া যায় এবং ফটোস্ট্যাট করা হয়। agrees with source.",
+        "graphics": "No separate logo or watermark is required by this source.",
+        "table": "Four columns পরিমাণ / দ্রব্যের নাম / দর / টাকা, open writing body, amount total below final columns, and full-width words row agree.",
+        "footer": "Seller signature label and line are present in the source position.",
+        "color": "Blue type/rules and pale writing-field fills follow source.",
+        "geometry": "Single portrait copy occupies the source area; no gross padding or glyph clipping identified. Different natural title width is accepted."
+      },
+      "issues": [],
+      "uncertain": []
+    },
+    {
+      "page": 2,
+      "name": "অঙ্গরূপা / ANGARUPA",
+      "status": "pass_with_accepted_changes",
+      "checks": {
+        "title": "অঙ্গরূপা and ANGARUPA agree.",
+        "contacts": "মোবাইল: ০১৭১২-৬৯৫৭৬৮ and ২১-২২নং ক্যাপসুল মার্কেট, ভিক্টোরিয়া রোড, টাঙ্গাইল। agree.",
+        "wording": "দেশী-বিদেশী প্রসাধনী, উপহার, খেলনা, ফুল ও RFL পণ্য খুচরা এবং পাইকারী বিক্রেতা। agrees.",
+        "graphics": "No separate source logo or watermark is missing.",
+        "table": "Source is a blank letterhead; native correctly has no invented table.",
+        "footer": "No printed totals or signature footer is required by this source.",
+        "color": "Blue letterhead, underline, and date/reference fields agree.",
+        "geometry": "Blank writing area retained; no material clipping found."
+      },
+      "issues": [],
+      "uncertain": []
+    },
+    {
+      "page": 3,
+      "name": "মেসার্স বাবুল স্টোর",
+      "status": "corrections_prepared",
+      "checks": {
+        "title": "Shop title agrees.",
+        "contacts": "প্রোঃ মোঃ বাবুল মিয়া, ০১৭২৮-১৭৫৮২২, and পার্ক বাজার, টাঙ্গাইল। agree.",
+        "graphics": "No separate source logo or watermark is required.",
+        "table": "Five columns সংখ্যা / বিবরণ / পরিমাণ / দর / টাকা, 30 numbered body rows, and total row agree.",
+        "footer": "Buyer/seller labels and return condition are present; extra native label/rules identified below.",
+        "geometry": "Single portrait copy and principal table geometry agree; no material glyph clipping seen."
+      },
+      "issues": [
+        {
+          "selector": "[data-key='p3.label.29']",
+          "actual": "Product description begins চট, ডাউল and uses মালামাল.",
+          "expected": "এখানে চাউল, ডাউল, আটা, ময়দা, তেল, চিনি ইত্যাদি দ্রব্যাদি পাইকারী ও খুচরা বিক্রয় করা হয়।",
+          "sourceEvidence": "Enlarged original PDF page 3 product line; tmp/voucher-comparison/audit-crops/03-header.png.",
+          "resolution": "Keyed text override saved."
+        },
+        {
+          "selector": "[data-key='p3.label.72']",
+          "actual": "Invented কথায় label below table.",
+          "expected": "No printed words label in original.",
+          "sourceEvidence": "Original page 3 lower table/footer area.",
+          "resolution": "Postprocessor removes only this label. p3.copy0.words remains an empty editable field so saved user text is preserved."
+        },
+        {
+          "selector": "[data-key='p3.label.75']; .signature",
+          "actual": "Return condition is solid blue with white text; added horizontal signature rules.",
+          "expected": "White condition capsule with blue outline/type; printed signature labels have no added horizontal rules.",
+          "sourceEvidence": "tmp/voucher-comparison/audit-crops/03-footer.png.",
+          "resolution": "Scoped CSS saved."
+        }
+      ],
+      "uncertain": []
+    },
+    {
+      "page": 4,
+      "name": "M.R BATTERY & IPS",
+      "status": "corrections_prepared_by_root_and_text_overrides",
+      "checks": {
+        "title": "M.R BATTERY & IPS and English description agree.",
+        "contacts": "01718 647400, 01736 440077, 01963 924902 agree.",
+        "graphics": "Original MR header logo and six footer brand graphics are retained.",
+        "table": "Two copies, five columns SL. / PARTICULARS / QUANTITY / RATE / AMOUNT and nine body rows agree.",
+        "footer": "পুরাতন ব্যাটারী ক্রয়-বিক্রয় করা হয়। বিক্রিত মাল ফেরত কিংবা বদল হয় না। agrees.",
+        "color": "Black type/rules and monochrome brand graphics agree."
+      },
+      "issues": [
+        {
+          "selector": "[data-key='p4.label.95'], [data-key='p4.label.109']",
+          "actual": "Total",
+          "expected": "TOTAL TAKA -",
+          "sourceEvidence": "Original page 4 amount totals on both copies.",
+          "resolution": "Keyed text override saved."
+        },
+        {
+          "selector": "[data-key='p4.label.96'], [data-key='p4.label.97'], [data-key='p4.label.110'], [data-key='p4.label.111']",
+          "actual": "Wrong bracket placement and short literal dot strings.",
+          "expected": "In Word [Taka, two dotted writing lines, then Only].",
+          "sourceEvidence": "Original page 4 words amount area.",
+          "resolution": "Root owns structural dotted rules; saved text values are In Word [Taka and Only]."
+        },
+        {
+          "selector": "[data-key='p4.label.99'], [data-key='p4.label.113']",
+          "actual": "for M.R Battery & IPS",
+          "expected": "for M.R BATTERY & IPS",
+          "sourceEvidence": "Original page 4 issuer labels.",
+          "resolution": "Keyed text override saved."
+        },
+        {
+          "selector": "page 4 .table-block .rule at x0/35/411, bottom y365; direct .canvas > .rule; .signature; footer brands and condition",
+          "actual": "Extra full-width total row; solid writing lines; added signature border; lower condition partially exceeds raw 1414px canvas.",
+          "expected": "Open words area below body; only final two columns continue through total; dotted form lines; issuer label without extra border; full footer inside canvas.",
+          "sourceEvidence": "Original page 4 both copies and lower footer versus pair 04.",
+          "resolution": "Root implemented separate structural CSS: vertical rules to332.5, bottom only x524 width278, centered total, signature left/no border, brands y1310 and condition y1385."
+        }
+      ],
+      "uncertain": [
+        "Handwritten signature is intentionally omitted; source handwriting does not require a native facsimile."
+      ]
+    },
+    {
+      "page": 5,
+      "name": "গিফট সেন্টার",
+      "status": "corrections_prepared_with_phone_uncertainty",
+      "checks": {
+        "title": "Shop title and প্রোঃ মোঃ শফিকুল ইসলাম খান agree.",
+        "contacts": "First mobile ০১৭২৫-৬৫৬৩৮৯ agrees. Source address ভিক্টোরিয়া রোড (খাল পাড়) মাহমুদুল হাসান কলেজের উত্তর পার্শ্বে, টাঙ্গাইল। agrees.",
+        "graphics": "No separate logo/watermark is required.",
+        "table": "Four columns মালের বিবরণ / সংখ্যা / দর / টাকা and unruled open body agree; total below final two columns agrees.",
+        "footer": "Condition band and buyer/seller signature rules agree.",
+        "color": "Black type/rules and filled condition band agree.",
+        "geometry": "Single portrait copy retained; no gross text clipping observed."
+      },
+      "issues": [
+        {
+          "selector": "[data-key='p5.label.119']",
+          "actual": "যাবতীয় সিরামিক, ইউপিভিসি, মেলামাইন, হটপট, দেশী-বিদেশী কাঁচের",
+          "expected": "যাবতীয় সিরামিক্স, পাইরেক্স, মেলামাইন, হটপট, দেশী-বিদেশী কাঁচের",
+          "sourceEvidence": "High-resolution original product-line crop tmp/voucher-comparison/audit-crops/05-products-hi.png.",
+          "resolution": "Keyed text override saved."
+        },
+        {
+          "selector": "fieldline containing [data-key='p5.copy0.date']",
+          "actual": "Filled dark tag and outlined date box.",
+          "expected": "Plain date label/blank writing area without surrounding field box.",
+          "sourceEvidence": "Original page 5 date near upper right.",
+          "resolution": "Postprocessor adds source-plain-date and CSS removes its border/fill."
+        },
+        {
+          "selector": "[data-key='p5.label.132']",
+          "actual": "কথায় :",
+          "expected": "কথায় টাকা :",
+          "sourceEvidence": "Original page 5 words amount label.",
+          "resolution": "Keyed text override saved."
+        }
+      ],
+      "uncertain": [
+        "Second mobile is native ০১৬৬৫-৫০৭৭৬৩; scan may read ০১৬৬৫-৫৩৭৭৬৩. Root is independently enlarging the source; no speculative correction made here.",
+        "Second product line appears রাইচ কুকার in scan versus native রাইস কুকার; final consonant is unclear. No correction made."
+      ]
+    },
+    {
+      "page": 6,
+      "name": "ন্যাশনাল ইলেকট্রিক / National Electric",
+      "status": "pass_with_accepted_changes",
+      "checks": {
+        "title": "ন্যাশনাল ইলেকট্রিক and National Electric agree; natural Kalpurush proportions are accepted.",
+        "contacts": "শাহানুর ইসলাম; দোকান ফোন : ৫১০৬১; বাসা ফোন : ৬৪৭২৭; মোবা : ০১৭১০-৮৭৯৪০১; নিরালা মোড়, টাঙ্গাইল। agree.",
+        "graphics": "Original N emblem is retained.",
+        "table": "Original is blank letterhead; no invented table in native.",
+        "footer": "No printed total/signature footer is required.",
+        "color": "Green type and outlined/filled date band agree.",
+        "geometry": "Writing area remains blank; no material clipped glyphs or missing content found."
+      },
+      "issues": [],
+      "uncertain": [
+        "Source English badge has an outlined type treatment; its difference under the mandated common font is treated as an accepted typography change."
+      ]
+    },
+    {
+      "page": 7,
+      "name": "মোহাম্মদিয়া লাইব্রেরী",
+      "status": "corrections_prepared",
+      "checks": {
+        "title": "Shop heading agrees.",
+        "contacts": "মাহবুবুর রহমান খান; 01731-209420; 01628-946635; ভিক্টোরিয়া রোড, টাঙ্গাইল agree.",
+        "graphics": "Extracted library logo and faint book watermark are retained.",
+        "table": "Four columns and 15 empty body rows agree.",
+        "footer": "Printed condition and buyer/seller signature labels agree.",
+        "color": "Blue and pale-blue table shading agree."
+      },
+      "issues": [
+        {
+          "selector": "[data-key='p7.label.149'], [data-key='p7.label.150']",
+          "actual": "First line uses কোর্স; second uses সুলভ.",
+          "expected": "এখানে কেজি, স্কুল, কলেজের পাঠ্য পুস্তক ও সৃজনশীল / বই ন্যায্য মূল্যে খুচরা ও পাইকারী বিক্রয় করা হয়।",
+          "sourceEvidence": "High-resolution original product lines tmp/voucher-comparison/audit-crops/07-products-hi.png.",
+          "resolution": "Keyed text overrides saved."
+        },
+        {
+          "selector": "[data-key='p7.label.148']",
+          "actual": "Rounded owner pill.",
+          "expected": "Angled parallelogram owner banner.",
+          "sourceEvidence": "Original page 7 header.",
+          "resolution": "Scoped clip-path CSS saved."
+        },
+        {
+          "selector": "[data-key='p7.label.160']; .table-block .rule x0/50; bottom y589; words amount area",
+          "actual": "মোট without equals; total row extends through left columns; words writing line absent.",
+          "expected": "মোট =; only last two columns extend through total; dotted words writing line.",
+          "sourceEvidence": "Original page 7 table bottom.",
+          "resolution": "Text override, shortened table rules, partial bottom rule, and native dotted writing rule saved."
+        },
+        {
+          "selector": ".signature",
+          "actual": "Added horizontal rules.",
+          "expected": "Source has printed signature labels without these additional rules.",
+          "sourceEvidence": "Original page 7 footer.",
+          "resolution": "Scoped CSS saved."
+        }
+      ],
+      "uncertain": [
+        "Watermark scan opacity varies across the original; small native contrast differences are not content defects."
+      ]
+    },
+    {
+      "page": 8,
+      "name": "বারেক মাংস ঘর",
+      "status": "corrections_prepared",
+      "checks": {
+        "title": "Title and owner মোঃ মোস্তফা কামাল agree on both copies.",
+        "contacts": "01792-291448; 01881-189310; মাহমুদুল হাসান চাঁদ বাজার (পার্ক বাজার), টাঙ্গাইল agree.",
+        "graphics": "Original goat emblem retained on both copies.",
+        "table": "Five columns and open body without horizontal ruled rows agree.",
+        "footer": "Condition band and buyer/seller signature labels agree.",
+        "geometry": "Two sideways copies are correctly mapped; natural letter widths differ under the accepted font change."
+      },
+      "issues": [
+        {
+          "selector": "[data-key='p8.label.184'], [data-key='p8.label.185'], [data-key='p8.label.198'], [data-key='p8.label.199']",
+          "actual": "সংখ্যা / বিবরণ",
+          "expected": "ক্রমিক নং / মালের বিবরণ",
+          "sourceEvidence": "Original page 8 both table headings, viewed upright.",
+          "resolution": "Keyed text overrides saved."
+        },
+        {
+          "selector": ".fieldline; .source-quantity-shade; money column stripe",
+          "actual": "Source pink form fills and quantity stripe absent; money shade ends above total row.",
+          "expected": "Pale pink name/address/date forms; vertically shaded quantity and money columns, money shading through total.",
+          "sourceEvidence": "tmp/voucher-comparison/audit-crops/08-upright.png.",
+          "resolution": "Scoped native gradients and stripe dimensions saved."
+        },
+        {
+          "selector": "p8.source.thankyou.0, p8.source.thankyou.1 (new native editable fields)",
+          "actual": "Missing printed diagonal thank-you wording.",
+          "expected": "ধন্যবাদ আবার আসবেন",
+          "sourceEvidence": "Original page 8 lower description area on each copy.",
+          "resolution": "Postprocessor adds editable native text and scoped rotation/color."
+        },
+        {
+          "selector": "[data-key='p8.label.190'], [data-key='p8.label.204'], p8.copy0.words, p8.copy1.words; table rules at first two interior boundaries",
+          "actual": "Words label/input outside table; vertical rules continue through its row.",
+          "expected": "Words writing area lies in merged first-three-column bottom row.",
+          "sourceEvidence": "Original page 8 lower table geometry.",
+          "resolution": "Postprocessor moves fields, shortens interior rules, and adds native dotted writing lines."
+        },
+        {
+          "selector": "[data-key='p8.label.189'], [data-key='p8.label.203']; .signature",
+          "actual": "Total label missing hyphen; added signature rules.",
+          "expected": "মোট- and source signature labels without additional rules.",
+          "sourceEvidence": "Original page 8 footer.",
+          "resolution": "Text overrides and CSS saved."
+        }
+      ],
+      "uncertain": [
+        "Tiny phone-handset pictogram beside source phone numbers is not reproduced; it is a small graphic detail rather than a wording discrepancy."
+      ]
+    },
+    {
+      "page": 9,
+      "name": "মেসার্স মেসবাহ্ উদ্দিন এন্ড ব্রাদার্স",
+      "status": "corrections_prepared_geometry_review_recommended",
+      "checks": {
+        "title": "Bengali/English shop names agree to readable scan detail.",
+        "contacts": "০৯২১-৬৩২৩৩, ৬২৬০৮ agree.",
+        "table": "Five columns, 15 numbered body rows, and total amount are retained.",
+        "footer": "Buyer/seller signature labels are present.",
+        "geometry": "Two sideways grayscale copies correctly selected; frame scale/inset warrants the residual check below."
+      },
+      "issues": [
+        {
+          "selector": ".logo-mesbah",
+          "actual": "Native MB initials on a circle instead of original emblem.",
+          "expected": "Genuine original MB logo graphic.",
+          "sourceEvidence": "Original page 9 upright header, PDF crop [49,128,112,192].",
+          "resolution": "Postprocessor adds selector; other agent extracted mesbah-mb.png and registered target page9 with shared logo pipeline."
+        },
+        {
+          "selector": "p9.source.mobile-label.0/1 and p9.source.mobile.0/1 (new native editable fields)",
+          "actual": "Mobile-number form after address is missing.",
+          "expected": "মোবাইল নং : with dotted writing area after address.",
+          "sourceEvidence": "tmp/voucher-comparison/audit-crops/09-upright.png, upper form area.",
+          "resolution": "Postprocessor adds printed labels and empty inputs, shortens address field, and adds dotted mobile/date rules."
+        },
+        {
+          "selector": ".table-block.light-head .th; .canvas > .rule",
+          "actual": "Dark table heading with white type under monochrome override; solid form writing lines.",
+          "expected": "Light-gray heading with charcoal type; dotted form writing lines.",
+          "sourceEvidence": "Original page 9 table heading and form lines.",
+          "resolution": "Scoped CSS saved; table grid rules remain solid."
+        },
+        {
+          "selector": "[data-key='p9.label.244'], [data-key='p9.label.273']; p9.copy0.words/p9.copy1.words; table rules x18/183",
+          "actual": "Words label/input outside table; interior rules cross writing row; missing full-width gray bottom shading.",
+          "expected": "Words area merged across first three columns within gray final row.",
+          "sourceEvidence": "Original page 9 table bottom.",
+          "resolution": "Postprocessor moves fields, shortens rules, and adds gray native shading."
+        },
+        {
+          "selector": ".signature",
+          "actual": "Added horizontal signature rules.",
+          "expected": "Printed labels without these extra lines.",
+          "sourceEvidence": "Original page 9 footer.",
+          "resolution": "Scoped CSS saved."
+        }
+      ],
+      "uncertain": [
+        "Frame geometry mismatch confirmed by root: PDF26–866 × y62–513 versus HTML66–862 × y64–492. Root is correcting source9 crop to [47,18,361,670], which restores the source frame size/position with uniform scaling. Await final recapture.",
+        "Small source print may spell প্রিন্টারস rather than native প্রিন্টার্স and গালস rather than গালস্; scan is insufficiently clear for confident correction."
+      ]
+    },
+    {
+      "page": 10,
+      "name": "নিরালা ঘর",
+      "status": "shared_page11_corrections_owned_by_agent11_20",
+      "checks": {
+        "title": "নিরালা ঘর title and extracted Nirala logo agree.",
+        "table": "Two side-by-side copies, five columns, and 23 preprinted menu rows are correctly mapped from shared page11 native template.",
+        "color": "Blue type, filled menu header, and thin ruled table agree.",
+        "geometry": "Table in old capture is roughly 7px lower than source at 893px page width; no severe clipping. Font-width differences are accepted."
+      },
+      "issues": [
+        {
+          "selector": "shared page11 phone text",
+          "actual": "০৯২১-৬১৬৬৩",
+          "expected": "০৯২১-৬১৩৬৩",
+          "sourceEvidence": "Original pages10/11 enlarged source, independently confirmed by agent11–20.",
+          "resolution": "Agent11–20 keyed correction applies to source10 and source11."
+        },
+        {
+          "selector": "shared page11 preprinted menu rows 2, 6, 7",
+          "actual": "ডাল/টিক্কা; ইলিশ/রুই/কৈ; বাইম/চিংড়ি/চিতল",
+          "expected": "ডাউল/টিক্কা; ইলিশ/রুই/কই; বাইয়েম/চিংড়ি/চিতল",
+          "sourceEvidence": "tmp/voucher-comparison/audit-crops/10-menu-hi.png; row7 confidence is lower than rows2/6.",
+          "resolution": "Shared text corrections coordinated with agent11–20."
+        },
+        {
+          "selector": "[data-key='p11.label.337'], [data-key='p11.label.338']",
+          "actual": "চাহিদা থাকলে আমাদের বলুন / প্রশংসা করলে আমাদের বলুন। / সেবাই আমাদের লক্ষ্য; ধন্যবাদ।",
+          "expected": "অভিযোগ থাকলে আমাদেরকে বলুন / প্রশংসা থাকলে অন্যদের বলুন। / “সেবাই আমাদের লক্ষ্য”; ম্যানেজার :",
+          "sourceEvidence": "tmp/voucher-comparison/audit-crops/10-menu-footer.png and shared source11 footer.",
+          "resolution": "Agent11–20 confirmed same footer and owns shared keyed correction."
+        },
+        {
+          "selector": "shared page11 total label and form writing rules",
+          "actual": "মোট; some writing lines are solid/absent.",
+          "expected": "মোট= and dotted name/address/date/words writing lines.",
+          "sourceEvidence": "Original page10 lower table/forms.",
+          "resolution": "Coordinated with agent11–20 for shared template correction."
+        }
+      ],
+      "uncertain": [
+        "Row7 fish word reads বাইয়েম in enlarged source; agent11–20 independently found the print unclear. Preserve this uncertainty in final QA."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [
+    "/voucher-assets/logos/alif-phone.png"
+  ],
+  "page": 24,
+  "slots": [
+    {
+      "height": "237.45mm",
+      "left": "0mm",
+      "top": "0mm",
+      "width": "177.402mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p24.label.798",
+      "text": "বিল/ চালান"
+    },
+    {
+      "key": "p24.label.799",
+      "text": "আলিফ আর্ট এন্ড স্ক্রীন প্রিন্ট"
+    },
+    {
+      "key": "p24.label.800",
+      "text": "ক্রেস্ট, নেমপ্লেট, ট্রফি, মেডেল, ডিজিটাল সাইন বোর্ড, ব্যানার/ফেস্টুন,"
+    },
+    {
+      "key": "p24.label.801",
+      "text": "লাইটিং বোর্ড, চাবির রিং, ক্যাপ, হুডি গেঞ্জি সরবরাহ ও প্রিন্ট করা হয়।"
+    },
+    {
+      "key": "p24.label.802",
+      "text": "পঙ্গু হাসপাতালের পশ্চিম পার্শ্বে, (বেবীস্ট্যান্ড রোড), টাঙ্গাইল।"
+    },
+    {
+      "key": "p24.label.803",
+      "text": "প্রোঃ আরিফুল ইসলাম (আরিফ)"
+    },
+    {
+      "key": "p24.label.804",
+      "text": "০১৭৬৮ ৪৭ ৯১ ৩৭\n০১৯৭৮ ৪৭ ৯১ ৩৭"
+    },
+    {
+      "key": "p24.label.805",
+      "text": "E-mail: alif.art1900@gmail.com"
+    },
+    {
+      "key": "p24.label.806",
+      "text": "নাম"
+    },
+    {
+      "key": "p24.copy0.নাম",
+      "text": ""
+    },
+    {
+      "key": "p24.label.807",
+      "text": "অর্ডার তাং-"
+    },
+    {
+      "key": "p24.label.808",
+      "text": "ঠিকানা"
+    },
+    {
+      "key": "p24.copy0.ঠিকানা",
+      "text": ""
+    },
+    {
+      "key": "p24.label.809",
+      "text": "ডেলিভারী তাং-"
+    },
+    {
+      "key": "p24.label.810",
+      "text": "সংখ্যা"
+    },
+    {
+      "key": "p24.label.811",
+      "text": "বিবরণ"
+    },
+    {
+      "key": "p24.label.812",
+      "text": "পরিমাণ"
+    },
+    {
+      "key": "p24.label.813",
+      "text": "দর"
+    },
+    {
+      "key": "p24.label.814",
+      "text": "টাকা"
+    },
+    {
+      "key": "p24.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r1.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r2.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r3.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r4.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r5.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r6.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r7.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r8.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r9.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r10.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p24.copy0.r11.c4",
+      "text": ""
+    },
+    {
+      "key": "p24.label.815",
+      "text": "মোট"
+    },
+    {
+      "key": "p24.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p24.label.816",
+      "text": "জমা"
+    },
+    {
+      "key": "p24.copy0.total1",
+      "text": ""
+    },
+    {
+      "key": "p24.label.817",
+      "text": "বাকি"
+    },
+    {
+      "key": "p24.copy0.total2",
+      "text": ""
+    },
+    {
+      "key": "p24.label.818",
+      "text": "কথায় :"
+    },
+    {
+      "key": "p24.copy0.words",
+      "text": ""
+    },
+    {
+      "key": "p24.label.819",
+      "text": "বিঃ দ্রঃ স্ক্রীন প্রিন্টের যাবতীয় কাজ করা হয়।"
+    },
+    {
+      "key": "p24.label.820",
+      "text": "কর্তৃপক্ষের স্বাক্ষর"
+    }
+  ]
+}

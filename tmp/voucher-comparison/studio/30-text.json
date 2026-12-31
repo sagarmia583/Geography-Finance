@@ -1,0 +1,778 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [],
+  "page": 30,
+  "slots": [
+    {
+      "height": "258.606mm",
+      "left": "0mm",
+      "top": "0mm",
+      "width": "98.6882mm"
+    },
+    {
+      "height": "258.606mm",
+      "left": "108.675mm",
+      "top": "0mm",
+      "width": "98.6882mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p30.label.888",
+      "text": "ক্যাশ মেমো/বিল"
+    },
+    {
+      "key": "p30.label.889",
+      "text": "চ্যাম্পিয়ন শপিং মল"
+    },
+    {
+      "key": "p30.label.890",
+      "text": "একটি অত্যাধুনিক সুপার মার্কেট"
+    },
+    {
+      "key": "p30.label.891",
+      "text": "যাবতীয় কসমেটিক, গিফট আইটেম, খেলনা, ক্রোকারিজ, বাচ্চাদের পোশাক,"
+    },
+    {
+      "key": "p30.label.892",
+      "text": "খেলনা, থ্রি-পিছ, বিছানা, স্কুল-কলেজের খাতাপত্র, চা, চাল, ডাল, আটা, ময়দাসহ"
+    },
+    {
+      "key": "p30.label.893",
+      "text": "সকল গৃহস্থালী পণ্যের বৃহৎ সমাহার।"
+    },
+    {
+      "key": "p30.label.894",
+      "text": "কুমুদিনী কলেজ গেট (দক্ষিণ পার্শ্বে), টাঙ্গাইল।"
+    },
+    {
+      "key": "p30.label.895",
+      "text": "মোবাইল : 01784-545706"
+    },
+    {
+      "key": "p30.label.904",
+      "text": "নাম :"
+    },
+    {
+      "key": "p30.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p30.label.905",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p30.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p30.label.906",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p30.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p30.label.907",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p30.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p30.label.908",
+      "text": "পরিমাণ"
+    },
+    {
+      "key": "p30.label.909",
+      "text": "মালের বিবরণ"
+    },
+    {
+      "key": "p30.label.910",
+      "text": "দর"
+    },
+    {
+      "key": "p30.label.911",
+      "text": "টাকা"
+    },
+    {
+      "key": "p30.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.label.912",
+      "text": "মোট"
+    },
+    {
+      "key": "p30.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p30.label.913",
+      "text": "কথায় :"
+    },
+    {
+      "key": "p30.copy0.words",
+      "text": ""
+    },
+    {
+      "key": "p30.label.914",
+      "text": "ক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p30.label.915",
+      "text": "বিক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p30.label.888",
+      "text": "ক্যাশ মেমো/বিল"
+    },
+    {
+      "key": "p30.label.889",
+      "text": "চ্যাম্পিয়ন শপিং মল"
+    },
+    {
+      "key": "p30.label.890",
+      "text": "একটি অত্যাধুনিক সুপার মার্কেট"
+    },
+    {
+      "key": "p30.label.891",
+      "text": "যাবতীয় কসমেটিক, গিফট আইটেম, খেলনা, ক্রোকারিজ, বাচ্চাদের পোশাক,"
+    },
+    {
+      "key": "p30.label.892",
+      "text": "খেলনা, থ্রি-পিছ, বিছানা, স্কুল-কলেজের খাতাপত্র, চা, চাল, ডাল, আটা, ময়দাসহ"
+    },
+    {
+      "key": "p30.label.893",
+      "text": "সকল গৃহস্থালী পণ্যের বৃহৎ সমাহার।"
+    },
+    {
+      "key": "p30.label.894",
+      "text": "কুমুদিনী কলেজ গেট (দক্ষিণ পার্শ্বে), টাঙ্গাইল।"
+    },
+    {
+      "key": "p30.label.895",
+      "text": "মোবাইল : 01784-545706"
+    },
+    {
+      "key": "p30.label.904",
+      "text": "নাম :"
+    },
+    {
+      "key": "p30.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p30.label.905",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p30.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p30.label.906",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p30.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p30.label.907",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p30.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p30.label.908",
+      "text": "পরিমাণ"
+    },
+    {
+      "key": "p30.label.909",
+      "text": "মালের বিবরণ"
+    },
+    {
+      "key": "p30.label.910",
+      "text": "দর"
+    },
+    {
+      "key": "p30.label.911",
+      "text": "টাকা"
+    },
+    {
+      "key": "p30.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r15.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c0",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c1",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c2",
+      "text": ""
+    },
+    {
+      "key": "p30.copy0.r16.c3",
+      "text": ""
+    },
+    {
+      "key": "p30.label.912",
+      "text": "মোট"
+    },
+    {
+      "key": "p30.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p30.label.913",
+      "text": "কথায় :"
+    },
+    {
+      "key": "p30.copy0.words",
+      "text": ""
+    },
+    {
+      "key": "p30.label.914",
+      "text": "ক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p30.label.915",
+      "text": "বিক্রেতার স্বাক্ষর"
+    }
+  ]
+}

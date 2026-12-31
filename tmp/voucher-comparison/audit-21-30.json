@@ -1,0 +1,340 @@
+{
+  "scope": "PDF pages21-30",
+  "reference": "public/voucher-assets/reference.pdf",
+  "pairOrientation": "left PDF / right HTML at equal A4 scale",
+  "auditedFiles": [
+    "tmp\\voucher-comparison\\pairs\\21.jpg",
+    "tmp\\voucher-comparison\\pairs\\22.jpg",
+    "tmp\\voucher-comparison\\pairs\\23.jpg",
+    "tmp\\voucher-comparison\\pairs\\24.jpg",
+    "tmp\\voucher-comparison\\pairs\\25.jpg",
+    "tmp\\voucher-comparison\\pairs\\26.jpg",
+    "tmp\\voucher-comparison\\pairs\\27.jpg",
+    "tmp\\voucher-comparison\\pairs\\28.jpg",
+    "tmp\\voucher-comparison\\pairs\\29.jpg",
+    "tmp\\voucher-comparison\\pairs\\30.jpg"
+  ],
+  "intentionalDifferences": [
+    "Natural Kalpurush without stretched letterforms",
+    "Printed receipt serials removed",
+    "Handwritten signatures omitted",
+    "Scan paper dirt/halftone texture not recreated as whole voucher imagery"
+  ],
+  "correctionFiles": [
+    "scripts/voucher-reference-21-30.json",
+    "scripts/voucher-reference-21-30.css",
+    "scripts/voucher-reference-21-30.mjs"
+  ],
+  "pages": [
+    {
+      "page": 21,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Shop title and owner match. Source phone is 01742-635120; original HTML transposed digits. High-resolution items inspected line by line.",
+        "originalGraphicsWatermarks": "Both original portraits and combined actual printed fish artwork retained.",
+        "tableColumnsRowsItems": "Six columns and 26 numbered preprinted rows match; confirmed incorrect fish labels corrected.",
+        "totalsSignaturesFooter": "Single total plus printed buyer/seller signature labels match. Unprinted amount-in-words label removed; empty field retained to preserve saved user writing.",
+        "paletteCopiesPaddingClipping": "Green palette retained; owner badge restored to pale green fill/green lettering and narrower source proportions. Root calibrating native crop to remove 3% deficit."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p21.label.652\"]",
+          "observed": "01742-365120",
+          "sourceEvidence": "pdf/21-header.png clearly prints 01742-635120",
+          "resolution": "JSON transposed digits corrected",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p21.label.658\"],[data-key=\"p21.label.676\"],[data-key=\"p21.label.684\"],[data-key=\"p21.label.686\"],[data-key=\"p21.label.700\"],[data-key=\"p21.label.706\"],[data-key=\"p21.label.708\"]",
+          "observed": "Several preprinted fish names differed",
+          "sourceEvidence": "pdf/21-items.png: মাছের ধরণ, তেলা পিয়া, ফেকা, গ্রাস কার্প, বায়েম, মাওলা, টেংড়া",
+          "resolution": "JSON source spellings restored",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p21.label.716\"]",
+          "observed": "Extra কথায় field absent PDF",
+          "sourceEvidence": "pairs/21.jpg original shows table followed only by signature labels",
+          "resolution": "Transform removes invented label only; existing editable words field remains for saved user text.",
+          "status": "fixed"
+        },
+        {
+          "selector": ".fish .pill.line",
+          "observed": "Owner badge too wide with white plain background",
+          "sourceEvidence": "pdf/21-header.png owner badge is a smaller outlined pale green badge with green text",
+          "resolution": "CSS width/color corrected",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Preprinted row 9 spelling is blurred; retained existing কার্পু rather than inventing a replacement.",
+        "The owner pale fill is a printed halftone; a flat pale green native CSS fill is an intentional approximation."
+      ]
+    },
+    {
+      "page": 22,
+      "status": "reviewed_no_new_content_change",
+      "checks": {
+        "titleOwnerContactsAddress": "National Electric Bengali/English title, Shahinur Islam owner, Nirala Mor address and three contacts inspected; same design as page 6.",
+        "originalGraphicsWatermarks": "Original National logo present in both copies.",
+        "tableColumnsRowsItems": "Source is blank letterhead; no table should be invented. HTML retains blank body.",
+        "totalsSignaturesFooter": "Date capsule and empty date field present; no source total/signature/footer.",
+        "paletteCopiesPaddingClipping": "Green palette and two rotated copies retained. Root adjusted first-copy content offset by 6.8mm to match source logo/date position without changing slot sizes."
+      },
+      "issues": [],
+      "uncertain": [
+        "Tiny mobile digits are shared with source page 6; no independent speculative correction applied."
+      ]
+    },
+    {
+      "page": 23,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Shop/owner/address and both phone numbers match; source first phone label spells মোবাইল, corrected.",
+        "originalGraphicsWatermarks": "Both original pink chicken header groups and printed body chicken watermark present.",
+        "tableColumnsRowsItems": "Five columns and 22 preprinted building/floor entries match; three date boxes restored.",
+        "totalsSignaturesFooter": "Source footer is স্বাক্ষর; old HTML said ধন্যবাদ. Both copies corrected.",
+        "paletteCopiesPaddingClipping": "Pink ink and two rotated copies retained. Source gradients recreated in CSS, not raster table images."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p23.label.724\"],[data-key=\"p23.label.730\"]",
+          "observed": "Phone label abbreviated মোবাঃ",
+          "sourceEvidence": "pdf/23-header.png shows মোবাইল :",
+          "resolution": "Expanded verified first phone label only",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p23.label.764\"],[data-key=\"p23.label.797\"]",
+          "observed": "Footer said ধন্যবাদ",
+          "sourceEvidence": "pairs/23.jpg original bottom reads স্বাক্ষর",
+          "resolution": "JSON restores source footer",
+          "status": "fixed"
+        },
+        {
+          "selector": ".fieldline:has(>.field[data-key$=\".date\"])",
+          "observed": "Date was one undivided box",
+          "sourceEvidence": "pdf/23-header.png shows three date compartments",
+          "resolution": "CSS adds two native vertical dividers",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "The small name/prefix immediately before 01730-650800 is blurred in the compressed scan; retained existing হুজুর and flagged instead of guessing."
+      ]
+    },
+    {
+      "page": 24,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Alif Art title, proprietor Ariful Islam (Arif), product/service text, two mobile numbers, email and hospital-side address inspected.",
+        "originalGraphicsWatermarks": "Original white phone emblem retained; green header is native CSS.",
+        "tableColumnsRowsItems": "Five continuous columns match; two eight-compartment date boxes retained. Source name/address tags are green type on white, corrected.",
+        "totalsSignaturesFooter": "মোট= / জমা= / বাকি= source punctuation restored. Footer note capsule narrowed to leave printed authority signature visible.",
+        "paletteCopiesPaddingClipping": "Single rotated copy and white on green heading retained. Footer capsule previously overlapped source signature region."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p24.label.815\"],[data-key=\"p24.label.816\"],[data-key=\"p24.label.817\"]",
+          "observed": "Missing equals signs in three totals labels",
+          "sourceEvidence": "pairs/24.jpg and pdf/24-upright.png print মোট= জমা= বাকি=",
+          "resolution": "JSON restores equals",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p24.label.819\"]",
+          "observed": "580px capsule ran into authority signature and blank border",
+          "sourceEvidence": "pdf/24-footer.png has a centered narrow capsule and separate right signature",
+          "resolution": "CSS narrows and centers source note; preserves signature location",
+          "status": "fixed"
+        },
+        {
+          "selector": ".fieldline>.tag",
+          "observed": "Native name/address tags were white on solid green",
+          "sourceEvidence": "pdf/24-header.png shows green outlines and green letters on white",
+          "resolution": "CSS restores outlined tags",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Very faint large body mark may be back-side ink/scan bleed-through rather than intentional watermark; not reproduced without evidence."
+      ]
+    },
+    {
+      "page": 25,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Black variant shares page23 shop, owner, address and contact wording.",
+        "originalGraphicsWatermarks": "Actual black chicken header groups and body watermark retained.",
+        "tableColumnsRowsItems": "Five columns and all 22 floor labels match page23; date compartments restored by shared native template.",
+        "totalsSignaturesFooter": "Source footer স্বাক্ষর corrected through shared page23 keys.",
+        "paletteCopiesPaddingClipping": "Two black/grayscale rotated copies retained. Expected scan texture differs from crisp native rules."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p23.label.764\"],[data-key=\"p23.label.797\"]",
+          "observed": "Same wrong ধন্যবাদ footer as page23",
+          "sourceEvidence": "pairs/25.jpg source footer reads স্বাক্ষর",
+          "resolution": "Shared template23 JSON correction covers page25",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Small prefix before second phone remains uncertain as on page23."
+      ]
+    },
+    {
+      "page": 26,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Suchi Decorator title, services, Stadium Market/Club Road address and all three mobiles inspected. Source owner spelling শাহিন restored.",
+        "originalGraphicsWatermarks": "Actual entrance artwork and stage inset retained in both copies.",
+        "tableColumnsRowsItems": "Source is blank letterhead with reference/date fields and large blank body; no table added.",
+        "totalsSignaturesFooter": "No totals/signature/footer in source; none invented.",
+        "paletteCopiesPaddingClipping": "Source owner capsule is dark purple with white letters, services pink, address purple; incorrect pink/dark capsule and black service copy corrected."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p26.label.824\"],[data-key=\"p26.label.831\"]",
+          "observed": "Owner name was শাহীন",
+          "sourceEvidence": "pdf/26-header.png prints শাহিন আকন্দ",
+          "resolution": "JSON source spelling restored",
+          "status": "fixed"
+        },
+        {
+          "selector": ".deco .pill,[data-key=\"p26.label.825\"],[data-key=\"p26.label.826\"],[data-key=\"p26.label.832\"],[data-key=\"p26.label.833\"]",
+          "observed": "Pink owner pill with dark text; service text black",
+          "sourceEvidence": "pdf/26-header.png clearly shows dark purple/white badge and pink services",
+          "resolution": "CSS palette restored",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Blank source paper is slightly textured blue only in heading area; native CSS uses a smooth pale blue fill intentionally."
+      ]
+    },
+    {
+      "page": 27,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Rangdhanu title/address/contacts/social links inspected. Material service list substitutions and P6 স্ক্রিন/টিভি mismatch corrected from 216dpi crop.",
+        "originalGraphicsWatermarks": "Blue/cyan header/footer geometric artwork recreated in native CSS; no wide header image.",
+        "tableColumnsRowsItems": "Seven bilingual columns match. Grand Total row now spans all columns and label sits inside measurement area as source.",
+        "totalsSignaturesFooter": "In Words writable row, two source Bengali conditions, Manager label and footer geometric panel restored.",
+        "paletteCopiesPaddingClipping": "Two rotated copies retained; native natural lettering differs intentionally from original custom brand wordmark."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p27.label.847\"],[data-key=\"p27.label.856\"]",
+          "observed": "Invented substitutions in services: ট্রান্স/ভিজিটিং and final advertising sentence",
+          "sourceEvidence": "pdf/27-header.png prints ক্লিয়ার স্টিকার, লেটার কাটিং স্টিকার, ডিজিটাল, and লেজার প্রিন্টিং ... আপনার পাশে",
+          "resolution": "JSON restores complete four-line source service text",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p27.label.848\"],[data-key=\"p27.label.857\"]",
+          "observed": "ডিজিটাল স্ক্রিন (P6)",
+          "sourceEvidence": "pdf/27-header.png says ডিজিটাল টিভি (P6)",
+          "resolution": "JSON restores noun",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p27.label.871\"],[data-key=\"p27.label.885\"],.table-block>.rule",
+          "observed": "Total label and short total-row rule in wrong column",
+          "sourceEvidence": "pdf/27-footer.png Grand Total sits at right of measurement column and full-width row boundary",
+          "resolution": "CSS repositions label; transform extends row rule",
+          "status": "fixed"
+        },
+        {
+          "selector": "[data-key=\"p27.label.872\"],[data-key=\"p27.label.873\"],[data-key=\"p27.label.886\"],[data-key=\"p27.label.887\"]",
+          "observed": "Note and Authorised Signature replaced source footer; conditions and decorative panel absent",
+          "sourceEvidence": "pdf/27-footer.png shows In Words, two Bengali conditions and Manager over blue/cyan footer",
+          "resolution": "JSON and structural transform restore editable source footer with unique p27.source keys",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Tiny decorative glyphs in six contact bullets are represented by native bullets; source icon outlines are not separately reproduced."
+      ]
+    },
+    {
+      "page": 28,
+      "status": "reviewed_shared_fixes",
+      "checks": {
+        "titleOwnerContactsAddress": "City Stationary title, English title, two service lines, Panch Ani Bazar address and all three contacts inspected at 216dpi.",
+        "originalGraphicsWatermarks": "No source header logo or watermark; none added.",
+        "tableColumnsRowsItems": "Five columns including narrow paisa column and open continuous writing area match.",
+        "totalsSignaturesFooter": "Total, in words, buyer/seller labels and return policy present.",
+        "paletteCopiesPaddingClipping": "Two rotated black copies retained. Source return policy is plain italic text; shared template16 capsule treatment should be removed by pages11-20 owner."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p16.label.506\"]",
+          "observed": "Return policy rendered white in long black capsule",
+          "sourceEvidence": "pairs/28.jpg source policy is plain black italic between signature captions",
+          "resolution": "Root/pages11-20 owner notified/shared correction expected",
+          "status": "shared_template_owner"
+        }
+      ],
+      "uncertain": []
+    },
+    {
+      "page": 29,
+      "status": "reviewed_shared_fixes",
+      "checks": {
+        "titleOwnerContactsAddress": "Barek Mangsher Ghor owner Mostofa Kamal and mobiles 01792-291448/01881-189310 verified identical to shared source8. Full market address matches.",
+        "originalGraphicsWatermarks": "Actual black goat retained. Source also has small handset illustration and diagonal thank-you wording.",
+        "tableColumnsRowsItems": "Five columns match. Source quantity column has same grayscale shading as SL and amount. Shared template8 owner implementing.",
+        "totalsSignaturesFooter": "Total/words and buyer/seller labels plus no-return note match; shared correction restoring diagonal thank-you.",
+        "paletteCopiesPaddingClipping": "Two grayscale copies retained; variant owner/contact text does not differ from source8."
+      },
+      "issues": [
+        {
+          "selector": ".table-block .brand-chicken,.barek",
+          "observed": "Missing quantity gradient, diagonal thank-you and small mobile illustration",
+          "sourceEvidence": "pairs/29.jpg and pdf/29-header.png",
+          "resolution": "Shared template8 owner notified; no variant-specific text override needed",
+          "status": "shared_template_owner"
+        }
+      ],
+      "uncertain": []
+    },
+    {
+      "page": 30,
+      "status": "corrected_pending_final_capture",
+      "checks": {
+        "titleOwnerContactsAddress": "Champion title/subtitle/address and mobile 01784-545706 match. Three product-description lines materially incorrect and corrected against 216dpi source.",
+        "originalGraphicsWatermarks": "No source header logo or watermark. All headings remain editable HTML.",
+        "tableColumnsRowsItems": "Four continuous columns match; original three date compartments restored.",
+        "totalsSignaturesFooter": "Source boxed no-return note between buyer/seller signatures omitted previously; restored with unique source keys.",
+        "paletteCopiesPaddingClipping": "Two side-by-side blue copies retained. Header line-box heights adjusted to avoid Kalpurush overflow while preserving layout."
+      },
+      "issues": [
+        {
+          "selector": "[data-key=\"p30.label.891\"],[data-key=\"p30.label.892\"],[data-key=\"p30.label.893\"],[data-key=\"p30.label.899\"],[data-key=\"p30.label.900\"],[data-key=\"p30.label.901\"]",
+          "observed": "Invented products and altered concluding sentence",
+          "sourceEvidence": "pdf/30-header.png: বেবীফুড; গহনা; no চা or ময়দা; final line মশলা ইত্যাদি পণ্যের প্রচুর সমাহার।",
+          "resolution": "JSON restores all three lines on both originals",
+          "status": "fixed"
+        },
+        {
+          "selector": ".source-champion-return-note",
+          "observed": "Missing boxed no-return footer",
+          "sourceEvidence": "pdf/30-footer.png shows boxed বিঃ দ্রঃ বিক্রিত মাল ফেরত নেওয়া হয় না। between signature labels",
+          "resolution": "Transform adds both editable source return-policy labels",
+          "status": "fixed"
+        },
+        {
+          "selector": ".champion>.piece:nth-child(3),.champion>.piece:nth-child(4),.champion>.piece:nth-child(5),.champion>.piece:nth-child(6),.champion>.piece:nth-child(7),.champion>.piece:nth-child(8)",
+          "observed": "Some native line boxes shorter than rendered Kalpurush text",
+          "sourceEvidence": "Root DOM scrollHeight measurements and pairs/30.jpg",
+          "resolution": "CSS raises line-box heights and fits source text in normal line-height",
+          "status": "fixed"
+        }
+      ],
+      "uncertain": [
+        "Original custom outlined title letters intentionally replaced by natural Kalpurush. Pale blue halftone column texture is recreated as smooth native CSS shading."
+      ]
+    }
+  ]
+}

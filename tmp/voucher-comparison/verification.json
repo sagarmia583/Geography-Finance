@@ -1,0 +1,14 @@
+{
+  "pagesCompared": 30,
+  "originalPdfSha256": "754887d927eae45ef9e49d95c9cfd2abc1c38157a263a73de675a4649bad7439",
+  "templateHtmlSha256": "324c9a6c163fc7cb36e68220849bf0c98ebd8b3e0c70e69be920953dd57e7ba6",
+  "templateCssSha256": "5329c8b53e078b6e7f08e6d072524d400dc6a85293c8fd7a9984c85eb0d7e3d8",
+  "isolatedGraphics": 38,
+  "editableFields": 3238,
+  "brokenImages": 0,
+  "hiddenTextOverflow": 0,
+  "testsPassed": 17,
+  "scopedEslint": "passed",
+  "productionBuild": "passed",
+  "comparisonReport": "C:\\Users\\CEDP\\.codex\\visualizations\\2026\\10\\17\\01a14898-99a2-7003-b129-718648eb7ef1\\voucher-reference-comparison.html"
+}

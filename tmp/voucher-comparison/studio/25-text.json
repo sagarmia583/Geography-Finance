@@ -1,0 +1,925 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [
+    "/voucher-assets/logos/chickens-black-left.png",
+    "/voucher-assets/logos/chickens-black-right.png",
+    "/voucher-assets/logos/chickens-black-left.png",
+    "/voucher-assets/logos/chickens-black-right.png",
+    "/voucher-assets/logos/shafikul-chickens-black-watermark.png",
+    "/voucher-assets/logos/chickens-black-left.png",
+    "/voucher-assets/logos/chickens-black-right.png",
+    "/voucher-assets/logos/chickens-black-left.png",
+    "/voucher-assets/logos/chickens-black-right.png",
+    "/voucher-assets/logos/shafikul-chickens-black-watermark.png"
+  ],
+  "page": 25,
+  "slots": [
+    {
+      "height": "116.779mm",
+      "left": "5.9247mm",
+      "top": "7.1083mm",
+      "width": "202.116mm"
+    },
+    {
+      "height": "116.779mm",
+      "left": "4.0626mm",
+      "top": "133.026mm",
+      "width": "202.116mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p23.label.720",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p23.label.721",
+      "text": "মেসার্স শফিকুল এন্টারপ্রাইজ"
+    },
+    {
+      "key": "p23.label.722",
+      "text": "প্রোঃ মোঃ শফিকুল ইসলাম"
+    },
+    {
+      "key": "p23.label.723",
+      "text": "পার্ক বাজার, টাঙ্গাইল।"
+    },
+    {
+      "key": "p23.label.724",
+      "text": "মোবাঃ ০১৫৫২-৪৩৭১২৭, হুজুর : ০১৭৩০-৬৫০৮০০"
+    },
+    {
+      "key": "p23.label.725",
+      "text": "বিঃ দ্রঃ এখানে লেয়ার, ব্রয়লার এবং সোনালী মুরগী পাইকারী ও খুচরা বিক্রয় করা হয়।"
+    },
+    {
+      "key": "p23.label.732",
+      "text": "নাম :"
+    },
+    {
+      "key": "p23.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p23.label.733",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p23.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p23.label.734",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p23.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p23.label.735",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p23.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p23.label.736",
+      "text": "আবাসিক"
+    },
+    {
+      "key": "p23.label.737",
+      "text": "কেজি"
+    },
+    {
+      "key": "p23.label.738",
+      "text": "গ্রাম"
+    },
+    {
+      "key": "p23.label.739",
+      "text": "দর"
+    },
+    {
+      "key": "p23.label.740",
+      "text": "টাকা"
+    },
+    {
+      "key": "p23.label.741",
+      "text": "ভবন"
+    },
+    {
+      "key": "p23.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p23.label.742",
+      "text": "২"
+    },
+    {
+      "key": "p23.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.743",
+      "text": "৩-১ম"
+    },
+    {
+      "key": "p23.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.744",
+      "text": "৩-২য়"
+    },
+    {
+      "key": "p23.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.745",
+      "text": "৩-৩য়"
+    },
+    {
+      "key": "p23.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.746",
+      "text": "৫"
+    },
+    {
+      "key": "p23.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.747",
+      "text": "৬-১ম"
+    },
+    {
+      "key": "p23.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.748",
+      "text": "৬-২য়"
+    },
+    {
+      "key": "p23.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.749",
+      "text": "৬-৩য়"
+    },
+    {
+      "key": "p23.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.750",
+      "text": "৭-১ম"
+    },
+    {
+      "key": "p23.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.751",
+      "text": "৭-২য়"
+    },
+    {
+      "key": "p23.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.752",
+      "text": "৮-১ম"
+    },
+    {
+      "key": "p23.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.753",
+      "text": "৮-২য়"
+    },
+    {
+      "key": "p23.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.754",
+      "text": "৮-৩য়"
+    },
+    {
+      "key": "p23.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.755",
+      "text": "৯"
+    },
+    {
+      "key": "p23.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.756",
+      "text": "১০"
+    },
+    {
+      "key": "p23.copy0.r15.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r15.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r15.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.757",
+      "text": "১১-১ম"
+    },
+    {
+      "key": "p23.copy0.r16.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r16.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r16.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.758",
+      "text": "১১-২য়"
+    },
+    {
+      "key": "p23.copy0.r17.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r17.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r17.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.759",
+      "text": "১২"
+    },
+    {
+      "key": "p23.copy0.r18.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r18.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r18.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.760",
+      "text": "১৩"
+    },
+    {
+      "key": "p23.copy0.r19.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r19.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r19.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.761",
+      "text": "১৪"
+    },
+    {
+      "key": "p23.copy0.r20.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r20.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r20.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.762",
+      "text": "১৫"
+    },
+    {
+      "key": "p23.copy0.r21.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r21.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r21.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.763",
+      "text": "মোট"
+    },
+    {
+      "key": "p23.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p23.label.764",
+      "text": "ধন্যবাদ"
+    },
+    {
+      "key": "p23.label.720",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p23.label.721",
+      "text": "মেসার্স শফিকুল এন্টারপ্রাইজ"
+    },
+    {
+      "key": "p23.label.722",
+      "text": "প্রোঃ মোঃ শফিকুল ইসলাম"
+    },
+    {
+      "key": "p23.label.723",
+      "text": "পার্ক বাজার, টাঙ্গাইল।"
+    },
+    {
+      "key": "p23.label.724",
+      "text": "মোবাঃ ০১৫৫২-৪৩৭১২৭, হুজুর : ০১৭৩০-৬৫০৮০০"
+    },
+    {
+      "key": "p23.label.725",
+      "text": "বিঃ দ্রঃ এখানে লেয়ার, ব্রয়লার এবং সোনালী মুরগী পাইকারী ও খুচরা বিক্রয় করা হয়।"
+    },
+    {
+      "key": "p23.label.732",
+      "text": "নাম :"
+    },
+    {
+      "key": "p23.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p23.label.733",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p23.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p23.label.734",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p23.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p23.label.735",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p23.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p23.label.736",
+      "text": "আবাসিক"
+    },
+    {
+      "key": "p23.label.737",
+      "text": "কেজি"
+    },
+    {
+      "key": "p23.label.738",
+      "text": "গ্রাম"
+    },
+    {
+      "key": "p23.label.739",
+      "text": "দর"
+    },
+    {
+      "key": "p23.label.740",
+      "text": "টাকা"
+    },
+    {
+      "key": "p23.label.741",
+      "text": "ভবন"
+    },
+    {
+      "key": "p23.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p23.label.742",
+      "text": "২"
+    },
+    {
+      "key": "p23.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.743",
+      "text": "৩-১ম"
+    },
+    {
+      "key": "p23.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.744",
+      "text": "৩-২য়"
+    },
+    {
+      "key": "p23.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.745",
+      "text": "৩-৩য়"
+    },
+    {
+      "key": "p23.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.746",
+      "text": "৫"
+    },
+    {
+      "key": "p23.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.747",
+      "text": "৬-১ম"
+    },
+    {
+      "key": "p23.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.748",
+      "text": "৬-২য়"
+    },
+    {
+      "key": "p23.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.749",
+      "text": "৬-৩য়"
+    },
+    {
+      "key": "p23.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.750",
+      "text": "৭-১ম"
+    },
+    {
+      "key": "p23.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.751",
+      "text": "৭-২য়"
+    },
+    {
+      "key": "p23.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.752",
+      "text": "৮-১ম"
+    },
+    {
+      "key": "p23.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.753",
+      "text": "৮-২য়"
+    },
+    {
+      "key": "p23.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.754",
+      "text": "৮-৩য়"
+    },
+    {
+      "key": "p23.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.755",
+      "text": "৯"
+    },
+    {
+      "key": "p23.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.756",
+      "text": "১০"
+    },
+    {
+      "key": "p23.copy0.r15.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r15.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r15.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.757",
+      "text": "১১-১ম"
+    },
+    {
+      "key": "p23.copy0.r16.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r16.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r16.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.758",
+      "text": "১১-২য়"
+    },
+    {
+      "key": "p23.copy0.r17.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r17.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r17.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.759",
+      "text": "১২"
+    },
+    {
+      "key": "p23.copy0.r18.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r18.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r18.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.760",
+      "text": "১৩"
+    },
+    {
+      "key": "p23.copy0.r19.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r19.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r19.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.761",
+      "text": "১৪"
+    },
+    {
+      "key": "p23.copy0.r20.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r20.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r20.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.762",
+      "text": "১৫"
+    },
+    {
+      "key": "p23.copy0.r21.c1",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r21.c2",
+      "text": ""
+    },
+    {
+      "key": "p23.copy0.r21.c3",
+      "text": ""
+    },
+    {
+      "key": "p23.label.763",
+      "text": "মোট"
+    },
+    {
+      "key": "p23.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p23.label.764",
+      "text": "ধন্যবাদ"
+    }
+  ]
+}

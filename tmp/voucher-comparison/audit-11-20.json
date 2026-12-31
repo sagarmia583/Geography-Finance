@@ -1,0 +1,190 @@
+{
+  "scope": "Source PDF pages 11–20 against equal-scale HTML captures. Kalpurush glyph shapes, removal of printed invoice serial values, and omission of handwritten signatures are intentional.",
+  "source": "public/voucher-assets/reference.pdf",
+  "evidenceDirectory": "tmp/voucher-comparison/audit-detail",
+  "implementation": ["scripts/voucher-reference-11-20.json", "scripts/voucher-reference-11-20.css", "scripts/voucher-reference-11-20.mjs", "scripts/extract-voucher-logos.py"],
+  "verification": "Changes are implemented in isolated generator inputs; root performs the final regenerated thirty-page visual capture and build/tests.",
+  "pages": [
+    {
+      "page": 11,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "নিরালা ঘর, explanatory business line, নিরালা কমপ্লেক্স/নিরালা মোড়/মেইন রোড/টাঙ্গাইল checked; no proprietor printed.",
+        "contacts": "Phone independently enlarged and read as ০৯২১-৬১৩৬৩.",
+        "artwork": "Original circular Nirala header logo is present as isolated original artwork.",
+        "table": "Five columns, twenty-three preprinted food rows, one total row checked; headings and item order retained.",
+        "footer": "Source complaint/praise slogan and manager caption differ materially from old HTML and are corrected.",
+        "geometry_palette": "Single upright receipt, blue ink and reversed column headings retained. Small glyph-width differences are the explicit Kalpurush choice."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p11.label.279']","sourceEvidence":"11-header.png: ফোন : ০৯২১-৬১৩৬৩","previous":"০৯২১-৬১৬৬৩","fix":"Exact phone correction in keyed JSON."},
+        {"status":"implemented","selector":"[data-key='p11.label.337'], [data-key='p11.label.338']","sourceEvidence":"PDF footer: অভিযোগ থাকলে আমাদেরকে বলুন / প্রশংসা থাকলে অন্যদের বলুন। / সেবাই আমাদের লক্ষ্য; lower-right ম্যানেজার :","previous":"Different complaint/praise wording and ধন্যবাদ। instead of manager caption.","fix":"Exact source wording and caption restored."},
+        {"status":"implemented","selector":"[data-key='p11.label.292'], [data-key='p11.label.300'], [data-key='p11.label.302'], [data-key='p11.label.335']","sourceEvidence":"Food rows 2/6/7 and মোট= in full 11.png.","fix":"ডাউল/টিক্কা, ইলিশ/রুই/কই, বাইয়েম/চিংড়ি/চিতল, মোট= restored; row 7 reading retains stated uncertainty."},
+        {"status":"implemented","selector":".canvas > .rule, [data-field='p11.date'], [data-field='p11.copy0.words']","sourceEvidence":"Name, address, date and amount-in-words guides are dotted in PDF.","fix":"Dotted native CSS writing guides."}
+      ],
+      "uncertain": ["Row 7 first fish name is read as বাইয়েম by both audit agents with medium confidence because of compressed scan quality; the other two item names are clear."]
+    },
+    {
+      "page": 12,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "নিউ রেখা গ্লাস হাউজ and ভিক্টোরিয়া রোড, টাঙ্গাইল checked; no proprietor/logo/table is printed.",
+        "contacts": "All four numbers read from enlarged source header; old HTML differed in all four.",
+        "artwork_body": "Blank letterhead body remains native editable HTML; no invented table.",
+        "footer": "Source no-return wording verified verbatim.",
+        "geometry_palette": "Single upright blue letterhead; footer was too high in initial pair and moved toward measured source position."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p12.label.340'], [data-key='p12.label.341']","sourceEvidence":"12-header.png: রাবার / সেলোলাইট থাই / উন্নতমানের গাড়ীর কাঁচ ফিটিং","previous":"বোর্ড / সেলোটেপ পাই / গদির কট","fix":"Source business wording restored."},
+        {"status":"implemented","selector":"[data-key='p12.label.343']","sourceEvidence":"12-header.png: বিকাশ : ০১৭১৬-৬৫১৬৫০, মোবাঃ ০১৭১২-১৫৯৫০৩, ০১৭১২-৮৮১৬৬৬, ০১৭১১-৯৫২৫০৫","fix":"All four exact source numbers restored."},
+        {"status":"implemented","selector":"[data-key='p12.label.347']","sourceEvidence":"Upright source lower body: বিক্রিত মাল ফেরত যোগ্য নহে।","fix":"Verbatim wording; footer top adjusted to 1025 native px for final visual check."}
+      ],
+      "uncertain": ["Footer's final physical baseline needs the root's regenerated equal-scale capture; source position is lower than the initial HTML."]
+    },
+    {
+      "page": 13,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "ছেফাত রেস্টুরেন্ট, health-food tagline, event-order line and তালুকদার মার্কেট/পুরাতন বাসস্ট্যান্ড/টাঙ্গাইল checked.",
+        "contacts": "Enlarged source numbers verified as ০১৬৮৬-৫৩৩৫৬৬ and ০১৭০১-৩৩৮৩৮৩.",
+        "artwork": "Source is a pale English circular restaurant seal with plate/cutlery; original artwork newly extracted instead of generic Bangla circle.",
+        "table": "Five columns, thirty-two listed menu items, total area checked; date has three separate boxes.",
+        "footer": "Source caption is ম্যানেজারের স্বাক্ষর, not বিক্রেতার স্বাক্ষর.",
+        "geometry_palette": "Two sideways copies; flat pale pink quantity/amount columns replace inappropriate bright gradients."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p13.label.353']","sourceEvidence":"13-header.png: ০১৬৮৬-৫৩৩৫৬৬, ০১৭০১-৩৩৮৩৮৩","fix":"Incorrectly transposed phone digits corrected."},
+        {"status":"implemented","selector":"[data-key='p13.label.377'], [data-key='p13.label.378'], [data-key='p13.label.380'], [data-key='p13.label.381'], [data-key='p13.label.382'], [data-key='p13.label.383'], [data-key='p13.label.396']","sourceEvidence":"Upright 13.png menu: বাইম, বাতাসি, চিকেন বিরানী, কাচ্চি বিরানী, শাহী খিচুরী, পরটা, মোগলাই পরটা.","fix":"Native preprinted menu wording corrected without changing order."},
+        {"status":"implemented","selector":".watermark-seal","sourceEvidence":"13.png printed circular English restaurant plate/cutlery seal.","fix":"chefat-watermark.png isolated from the source; palette/size calibrated."},
+        {"status":"implemented","selector":".brand-pink, .table-block .th, .fieldline [data-field$='.date'], [data-key='p13.label.400']","sourceEvidence":"Flat pale pink columns, three date boxes, and manager signature caption.","fix":"CSS shading/date dividers and exact manager caption."},
+        {"status":"remaining-minor","selector":".table-block .cell-label","sourceEvidence":"Small printed dash leaders follow the source food list.","fix":"Not separately recreated; actual menu names and editable fields are present."}
+      ],
+      "uncertain": ["The circular seal's exact English spelling is not guessed; its original pixels are used."]
+    },
+    {
+      "page": 14,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "সততা কম্পিউটারস / Sotota Computers, হাবিব কমপ্লেক্স/ভিক্টোরিয়া রোড/টাঙ্গাইল checked; no proprietor printed.",
+        "contacts": "01625-636805, 01928-828927 and hpsonjay@gmail.com agree with the source.",
+        "artwork": "Original SC header logo and pale SC/Sotota Computers watermark are extracted source graphics.",
+        "table": "Five columns; Total, Add/Less and Grand Total cells; Bill-No, Date, Reference, Name, Address checked.",
+        "footer": "Taka in Word, warranty line, nonreturnable line and Received By/For: Sotota Computers retained.",
+        "geometry_palette": "Two sideways copies, navy bars with white type and pale purple address strip checked."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p14.label.472']","sourceEvidence":"14.png: Warranty Will Be Void If Physical Damage The Product. Stickerare Removed...","fix":"Exact source case, punctuation and printed Stickerare token restored."},
+        {"status":"implemented","selector":".canvas > .rule","sourceEvidence":"Name/address lines in original are dotted.","fix":"Dotted CSS guides; small table header fitting handled by root typography layer."},
+        {"status":"remaining-minor","selector":".computer .fill / .logo-sc surround","sourceEvidence":"The source invoice band has a decorative notch around the logo; HTML uses its calibrated straight bar plus isolated logo.","fix":"No change to this minor decorative band outline."}
+      ],
+      "uncertain": []
+    },
+    {
+      "page": 15,
+      "status": "shared-template-fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "City stationery header, English name, products, পাঁচ আনী বাজার/টাঙ্গাইল checked against source page 16 shared content.",
+        "contacts": "০১৭১৪-৫৯৪০৮০, ০১৭৫১-৬১৪০১২, ০১৭৭৭-৪২৩০৭০ verified; no proprietor/logo printed.",
+        "table": "Five columns including the narrow paisa column, blank body and one total row.",
+        "footer": "Words, buyer/seller captions and plain italic no-return policy checked.",
+        "geometry_palette": "Two sideways copies retained; shared native template 16."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-template-page='page-16'] [data-key='p16.label.506']","sourceEvidence":"15.jpg/16.png: বিক্রিত মাল ফেরত নেওয়া হয় না। as plain dark italic print between signature captions.","previous":"Added বিঃ দ্রঃ prefix inside an invented dark rounded capsule.","fix":"Exact copy and plain print restored for pages 15, 16 and 28."},
+        {"status":"implemented","selector":"[data-key='p16.label.495'], .source-column-shade","sourceEvidence":"Black reversed serial label and pale quantity/money printed strips.","fix":"Serial label remains after intentional invoice-value removal; shading is native CSS."}
+      ],
+      "uncertain": ["Paper-gray scan texture itself is intentionally not rasterized."]
+    },
+    {
+      "page": 16,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "মেসার্স সিটি ষ্টেশনারী এন্ড পেপার হাউজ / M/s. City Stationary & Paper House and both product lines checked.",
+        "contacts": "All three printed numbers agree with source; no proprietor/logo printed.",
+        "table": "Five columns, including narrow পঃ column, blank body, total and signature captions checked.",
+        "footer": "Exact plain no-return wording restored.",
+        "geometry_palette": "Single upright copy with black/gray print; shared template also supplies 15 and 28."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p16.label.506']","sourceEvidence":"16.png lower-center: বিক্রিত মাল ফেরত নেওয়া হয় না। plain italic.","fix":"Removed invented dark pill and extra prefix."},
+        {"status":"implemented","selector":"[data-key='p16.label.495'], .source-column-shade","sourceEvidence":"Original serial label remains a filled dark cell even when its invoice value is removed; first/money columns have pale gray print.","fix":"Source field label and CSS column shading restored."}
+      ],
+      "uncertain": ["Exact scan edge waviness/gray paper grain is outside native vector structure and is not reproduced."]
+    },
+    {
+      "page": 17,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "সুগন্ধা রেস্টুরেন্ট / এক্সক্লুসিভ, পুরাতন বাস স্ট্যান্ড/ময়মনসিংহ রোড/টাঙ্গাইল checked.",
+        "contacts": "০৯২১-৬২৮৮৫ and ০১৭৮০-৪৫২৭১০ match the source.",
+        "artwork": "Actual crescent/cutlery header logo retained; actual English Sugandha exclusive watermark newly isolated.",
+        "table": "Five columns, twenty-one numbered rows, final merged thank-you area and reversed total badge checked.",
+        "footer": "Words, buyer/seller captions retained; source date form has dark tag plus three editable blank cells.",
+        "geometry_palette": "Two sideways copies, gray table header and black/white bill/date/total badges. Root calibrates outer receipt frame through crop17."
+      },
+      "issues": [
+        {"status":"implemented","selector":".watermark-ring","sourceEvidence":"17.png: Sugandha exclusive crescent/cutlery seal, not generic Bangla ring.","fix":"sugandha-watermark.png extracted on transparency; native geometry calibrated."},
+        {"status":"implemented","selector":"[data-key='p17.label.512'], [data-key='p17.label.518'], .source-date-cell","sourceEvidence":"Source date row has dark তারিখ label and three blank outlined cells.","previous":"One editable label occupied the entire box; actual date inputs missing.","fix":"Narrow original dark label plus six new editable date cells, three for each native source header."},
+        {"status":"implemented","selector":".source-thanks-banner, .source-total-background, [data-key='p17.label.547']","sourceEvidence":"Bottom row prints ধন্যবাদ আবার আসবেন and an oval white total badge in a dark cell.","fix":"Native merged thank-you area and reversed total badge inserted."},
+        {"status":"handled-by-root","selector":"native crop17","sourceEvidence":"Initial source/current frame x62–838 versus x66–808 at 108dpi.","fix":"Root owns revised crop [101,44,370,620]; no competing whole-frame resize added here."}
+      ],
+      "uncertain": ["Narrow watermark interruptions at original printed grid intersections cannot be recovered beyond compressed-source pixels."]
+    },
+    {
+      "page": 18,
+      "status": "fixes-implemented-with-one-unverified-phone",
+      "checks": {
+        "title_owner_address": "মেসার্স স্বপন কুমার দে টিম্বার / M/S. Shapan Kumar Day Timber, স্বপন কুমার দে, timber supply line and আকুর টাকুর পাড়া/তালতলা/টাঙ্গাইল checked.",
+        "contacts": "First mobile ০১৭১৬-১২০৩০০ matches; the second printed number is compressed/blurred and remains explicitly unverified.",
+        "artwork_body": "Actual MSK header logo retained; blank letterhead body with সূত্র/date fields, no invented table.",
+        "footer": "No footer beyond header separator/form fields is printed.",
+        "geometry_palette": "Source has navy Bangla title, red English business/mobile/address/rule and green English proprietor, all restored."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p18.label.583'] through [data-key='p18.label.589'], .timber > .rule","sourceEvidence":"18-header.png clearly shows the four ink roles.","previous":"Bangla title red and most remaining print navy; colors reversed.","fix":"Source navy/red/green palette restored."},
+        {"status":"implemented","selector":"[data-key='p18.label.587']","sourceEvidence":"18-header.png English proprietor prefix is printed Pra.","fix":"Source Pra. Shapan kumar Day retained verbatim."},
+        {"status":"implemented","selector":"[data-key='p18.label.590'], [data-key='p18.label.591']","sourceEvidence":"সূত্র and date start immediately below the red separator, not far into the blank body.","fix":"Moved labels from native y460 to y350 below their calibrated separator."},
+        {"status":"unresolved-source-illegible","selector":"[data-key='p18.label.583'] second line","sourceEvidence":"18-header.png second mobile appears to begin ০১৭৩১-৮০…; old HTML ০১৭০১-১৮১৮৮৬ does not agree, but exact remaining digits cannot be read confidently.","fix":"No guessed replacement number entered."}
+      ],
+      "uncertain": ["Second mobile requires the original uncompressed artwork or user confirmation; exact last digits are not invented."]
+    },
+    {
+      "page": 19,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "মা স্টেশনারী এন্ড পেপার হাউজ, business wording and ভিক্টোরিয়া রোড/টাঙ্গাইল checked.",
+        "contacts": "01747-490904 agrees; source position is upper right, restored from incorrect lower-center position.",
+        "artwork": "Original pale calculator watermark retained; diagonal source thank-you print recreated as native editable text.",
+        "table": "Five columns, blank body, total area, words and buyer/seller captions checked.",
+        "geometry_palette": "Black/gray, dark memo/total badges, pale first/money columns restored; root owns isolated table scale/position calibration."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p19.label.598']","sourceEvidence":"19.jpg: mobile at upper-right adjacent to memo line.","fix":"Repositioned native phone within existing header."},
+        {"status":"implemented","selector":"[data-key='p19.label.593'], [data-key='p19.label.608'], .source-column-shade","sourceEvidence":"Source black memo and total badges contain white text; first/last table columns pale gray.","fix":"Reversed badge colors and gray native column shading."},
+        {"status":"implemented","selector":".source-thanks-watermark","sourceEvidence":"19.jpg diagonal lower-body print: ধন্যবাদ আবার আসবেন.","fix":"Inserted native editable diagonal printed text; no raster text patch."},
+        {"status":"handled-by-root","selector":".table-block","sourceEvidence":"Source vs initial HTML table rule extents measured by root.","fix":"Root owns top377px/scale1.027; no conflicting transform added here."}
+      ],
+      "uncertain": []
+    },
+    {
+      "page": 20,
+      "status": "fixes-implemented-awaiting-final-capture",
+      "checks": {
+        "title_owner_address": "মাজেদা স্টেশনারী এন্ড পেপার হাউজ and পাঁচআনী বাজার/টাঙ্গাইল checked; source proprietor and full product lines differ from old generic HTML and are corrected.",
+        "contacts": "01686-346853 and 01763-517839 agree; actual small bKash mark newly isolated.",
+        "artwork": "Actual MSP emblem retained; missing religious upper-left dotted note recreated in editable native text.",
+        "table": "Five columns, thirteen preprinted numbered rows, three totals, merged bottom-left words area checked.",
+        "footer": "Source no-return condition inserted between buyer/seller captions. Handwritten signature intentionally omitted.",
+        "geometry_palette": "Green print retained; owner band pale center restored; root owns isolated table top344px/scale1.02."
+      },
+      "issues": [
+        {"status":"implemented","selector":"[data-key='p20.label.616'] through [data-key='p20.label.619']","sourceEvidence":"20-header.png proprietor and three printed product lines, including পেষ্ট/এমাইল/রিমোভার, ডেভেলপার/অ্যালুনেট/ফাইবার/নাম্বার মেশিন, স্পাইরাল শিট/প্রিন্টারের কালি.","previous":"Generic unrelated stationery products and a different middle proprietor name.","fix":"Source wording transcribed into stable keyed JSON."},
+        {"status":"implemented","selector":".source-religious-note, .logo-bkash","sourceEvidence":"Upper-left source dotted box: আল্লাহ ব্যবসাকে করেছেন হালাল / ও সুদকে করেছেন হারাম।; bKash symbol beside second phone.","fix":"Native editable note plus isolated original brand artwork."},
+        {"status":"implemented","selector":".source-words-merged, [data-key='p20.label.646'], [data-key='p20.copy0.words']","sourceEvidence":"Words label/two dotted writing lines occupy merged bottom-left table cell, not outside table.","fix":"Moved existing keyed label/input into native merged cell, preserving keys and editing persistence."},
+        {"status":"implemented","selector":".source-return-condition, [data-key='p20.label.630'] through [data-key='p20.label.638']","sourceEvidence":"Source no-return footer and row labels ০১–০৯.","fix":"Exact footer inserted; preprinted row-leading zeros restored."},
+        {"status":"handled-by-root","selector":".table-block","sourceEvidence":"Root measured source/table discrepancy at equal A4 scale.","fix":"Root owns top344px/scale1.02; merged words cell is a child and follows that transform."}
+      ],
+      "uncertain": ["Product tokens এমাইল and অ্যালুনেট retain the visible source spelling, rather than replacing them with inferred modern terms."]
+    }
+  ]
+}

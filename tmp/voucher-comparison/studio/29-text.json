@@ -1,0 +1,807 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [
+    "/voucher-assets/logos/goat-black.png",
+    "/voucher-assets/logos/goat-black.png",
+    "/voucher-assets/logos/goat-black.png",
+    "/voucher-assets/logos/goat-black.png"
+  ],
+  "page": 29,
+  "slots": [
+    {
+      "height": "134.042mm",
+      "left": "4.7397mm",
+      "top": "4.7389mm",
+      "width": "203.301mm"
+    },
+    {
+      "height": "134.042mm",
+      "left": "0mm",
+      "top": "144.197mm",
+      "width": "203.301mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p8.label.166",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p8.label.167",
+      "text": "ক্যাশ মেমো"
+    },
+    {
+      "key": "p8.label.168",
+      "text": "01792-291448\n01881-189310"
+    },
+    {
+      "key": "p8.label.169",
+      "text": "বারেক মাংস ঘর"
+    },
+    {
+      "key": "p8.label.170",
+      "text": "প্রোঃ মোঃ মোস্তফা কামাল"
+    },
+    {
+      "key": "p8.label.171",
+      "text": "এখানে দেশী খাসির মাংস পাইকারী ও খুচরা বিক্রয় করা হয়।"
+    },
+    {
+      "key": "p8.label.172",
+      "text": "মাহমুদুল হাসান চাঁদ বাজার (পার্ক বাজার), টাঙ্গাইল।"
+    },
+    {
+      "key": "p8.label.180",
+      "text": "নাম :"
+    },
+    {
+      "key": "p8.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p8.label.181",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p8.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p8.label.182",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p8.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p8.label.183",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p8.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p8.label.184",
+      "text": "সংখ্যা"
+    },
+    {
+      "key": "p8.label.185",
+      "text": "বিবরণ"
+    },
+    {
+      "key": "p8.label.186",
+      "text": "পরিমাণ"
+    },
+    {
+      "key": "p8.label.187",
+      "text": "দর"
+    },
+    {
+      "key": "p8.label.188",
+      "text": "টাকা"
+    },
+    {
+      "key": "p8.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.label.189",
+      "text": "মোট"
+    },
+    {
+      "key": "p8.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p8.label.190",
+      "text": "কথায় :"
+    },
+    {
+      "key": "p8.copy0.words",
+      "text": ""
+    },
+    {
+      "key": "p8.label.191",
+      "text": "ক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p8.label.192",
+      "text": "বিক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p8.label.193",
+      "text": "বিঃ দ্রঃ বিক্রিত মাল ফেরত নেওয়া হয় না।"
+    },
+    {
+      "key": "p8.label.166",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p8.label.167",
+      "text": "ক্যাশ মেমো"
+    },
+    {
+      "key": "p8.label.168",
+      "text": "01792-291448\n01881-189310"
+    },
+    {
+      "key": "p8.label.169",
+      "text": "বারেক মাংস ঘর"
+    },
+    {
+      "key": "p8.label.170",
+      "text": "প্রোঃ মোঃ মোস্তফা কামাল"
+    },
+    {
+      "key": "p8.label.171",
+      "text": "এখানে দেশী খাসির মাংস পাইকারী ও খুচরা বিক্রয় করা হয়।"
+    },
+    {
+      "key": "p8.label.172",
+      "text": "মাহমুদুল হাসান চাঁদ বাজার (পার্ক বাজার), টাঙ্গাইল।"
+    },
+    {
+      "key": "p8.label.180",
+      "text": "নাম :"
+    },
+    {
+      "key": "p8.copy0.name",
+      "text": ""
+    },
+    {
+      "key": "p8.label.181",
+      "text": "ঠিকানা :"
+    },
+    {
+      "key": "p8.copy0.address",
+      "text": ""
+    },
+    {
+      "key": "p8.label.182",
+      "text": "ক্রমিক নং-"
+    },
+    {
+      "key": "p8.copy0.serial",
+      "text": ""
+    },
+    {
+      "key": "p8.label.183",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p8.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p8.label.184",
+      "text": "সংখ্যা"
+    },
+    {
+      "key": "p8.label.185",
+      "text": "বিবরণ"
+    },
+    {
+      "key": "p8.label.186",
+      "text": "পরিমাণ"
+    },
+    {
+      "key": "p8.label.187",
+      "text": "দর"
+    },
+    {
+      "key": "p8.label.188",
+      "text": "টাকা"
+    },
+    {
+      "key": "p8.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r1.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r2.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r3.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r4.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r5.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r6.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r7.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r8.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r9.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r10.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r11.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r12.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p8.copy0.r13.c4",
+      "text": ""
+    },
+    {
+      "key": "p8.label.189",
+      "text": "মোট"
+    },
+    {
+      "key": "p8.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p8.label.190",
+      "text": "কথায় :"
+    },
+    {
+      "key": "p8.copy0.words",
+      "text": ""
+    },
+    {
+      "key": "p8.label.191",
+      "text": "ক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p8.label.192",
+      "text": "বিক্রেতার স্বাক্ষর"
+    },
+    {
+      "key": "p8.label.193",
+      "text": "বিঃ দ্রঃ বিক্রিত মাল ফেরত নেওয়া হয় না।"
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [],
+  "page": 27,
+  "slots": [
+    {
+      "height": "126.426mm",
+      "left": "2.3699mm",
+      "top": "1.8617mm",
+      "width": "205.671mm"
+    },
+    {
+      "height": "126.426mm",
+      "left": "2.0313mm",
+      "top": "133.026mm",
+      "width": "205.671mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p27.label.840",
+      "text": "Bill/Chalan"
+    },
+    {
+      "key": "p27.label.841",
+      "text": "রংধনু"
+    },
+    {
+      "key": "p27.label.842",
+      "text": "সাইন"
+    },
+    {
+      "key": "p27.label.843",
+      "text": "টাঙ্গাইল"
+    },
+    {
+      "key": "p27.label.844",
+      "text": "Memo No:"
+    },
+    {
+      "key": "p27.label.845",
+      "text": ""
+    },
+    {
+      "key": "p27.label.846",
+      "text": "● East Adalat Para, Bajitpur Road, Tangail.\n● 02997753336\n● 01795-900 915\n● rangdhanusign7@gmail.com\n● Rangdhanu Sign Tangail\n● www.rangdhanusign.com"
+    },
+    {
+      "key": "p27.label.847",
+      "text": "পিভিসি, প্যানা, লাইটিং বোর্ড, ভিনাইল, ফ্রস্টেড স্টিকার,\nট্রান্স স্টিকার, কাটিং স্টিকার, পোস্টার, লিফলেট,\nক্রেস্ট, ভিজিটিং, মগ, প্লেট, গেঞ্জি প্রিন্ট, চাবির রিং, আইডি কার্ড\nএখানে প্রিন্ট সহ সকল প্রকার প্রিন্টিং কাজে রংধনু সাইন।"
+    },
+    {
+      "key": "p27.label.848",
+      "text": "বিঃ দ্রঃ অ্যাক্রিলিক সাইন বোর্ড ও ডিজিটাল স্ক্রিন (P6) এর কাজ করা হয়।"
+    },
+    {
+      "key": "p27.label.849",
+      "text": "নিজস্ব মেশিনে কাপড়ের ব্যানার প্রিন্ট করা হয়।"
+    },
+    {
+      "key": "p27.label.860",
+      "text": "Client :"
+    },
+    {
+      "key": "p27.copy0.Client :",
+      "text": ""
+    },
+    {
+      "key": "p27.label.861",
+      "text": "Address :"
+    },
+    {
+      "key": "p27.copy0.Address :",
+      "text": ""
+    },
+    {
+      "key": "p27.label.862",
+      "text": "Date :"
+    },
+    {
+      "key": "p27.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p27.label.863",
+      "text": "Mobile :"
+    },
+    {
+      "key": "p27.copy0.phone",
+      "text": ""
+    },
+    {
+      "key": "p27.label.864",
+      "text": "SL. No\nক্রমিক নং"
+    },
+    {
+      "key": "p27.label.865",
+      "text": "Description of work\nবিবরণ"
+    },
+    {
+      "key": "p27.label.866",
+      "text": "Measurement\nপরিমাপ"
+    },
+    {
+      "key": "p27.label.867",
+      "text": "Quantity\nসংখ্যা"
+    },
+    {
+      "key": "p27.label.868",
+      "text": "Per SFT\nপ্রতি বর্গফুট"
+    },
+    {
+      "key": "p27.label.869",
+      "text": "Total SFT\nমোট বর্গফুট"
+    },
+    {
+      "key": "p27.label.870",
+      "text": "Total Taka\nমোট টাকা"
+    },
+    {
+      "key": "p27.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.label.871",
+      "text": "Total"
+    },
+    {
+      "key": "p27.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p27.label.872",
+      "text": "Note: ................................................................................................"
+    },
+    {
+      "key": "p27.label.873",
+      "text": "Authorised Signature"
+    },
+    {
+      "key": "p27.label.840",
+      "text": "Bill/Chalan"
+    },
+    {
+      "key": "p27.label.841",
+      "text": "রংধনু"
+    },
+    {
+      "key": "p27.label.842",
+      "text": "সাইন"
+    },
+    {
+      "key": "p27.label.843",
+      "text": "টাঙ্গাইল"
+    },
+    {
+      "key": "p27.label.844",
+      "text": "Memo No:"
+    },
+    {
+      "key": "p27.label.845",
+      "text": ""
+    },
+    {
+      "key": "p27.label.846",
+      "text": "● East Adalat Para, Bajitpur Road, Tangail.\n● 02997753336\n● 01795-900 915\n● rangdhanusign7@gmail.com\n● Rangdhanu Sign Tangail\n● www.rangdhanusign.com"
+    },
+    {
+      "key": "p27.label.847",
+      "text": "পিভিসি, প্যানা, লাইটিং বোর্ড, ভিনাইল, ফ্রস্টেড স্টিকার,\nট্রান্স স্টিকার, কাটিং স্টিকার, পোস্টার, লিফলেট,\nক্রেস্ট, ভিজিটিং, মগ, প্লেট, গেঞ্জি প্রিন্ট, চাবির রিং, আইডি কার্ড\nএখানে প্রিন্ট সহ সকল প্রকার প্রিন্টিং কাজে রংধনু সাইন।"
+    },
+    {
+      "key": "p27.label.848",
+      "text": "বিঃ দ্রঃ অ্যাক্রিলিক সাইন বোর্ড ও ডিজিটাল স্ক্রিন (P6) এর কাজ করা হয়।"
+    },
+    {
+      "key": "p27.label.849",
+      "text": "নিজস্ব মেশিনে কাপড়ের ব্যানার প্রিন্ট করা হয়।"
+    },
+    {
+      "key": "p27.label.860",
+      "text": "Client :"
+    },
+    {
+      "key": "p27.copy0.Client :",
+      "text": ""
+    },
+    {
+      "key": "p27.label.861",
+      "text": "Address :"
+    },
+    {
+      "key": "p27.copy0.Address :",
+      "text": ""
+    },
+    {
+      "key": "p27.label.862",
+      "text": "Date :"
+    },
+    {
+      "key": "p27.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p27.label.863",
+      "text": "Mobile :"
+    },
+    {
+      "key": "p27.copy0.phone",
+      "text": ""
+    },
+    {
+      "key": "p27.label.864",
+      "text": "SL. No\nক্রমিক নং"
+    },
+    {
+      "key": "p27.label.865",
+      "text": "Description of work\nবিবরণ"
+    },
+    {
+      "key": "p27.label.866",
+      "text": "Measurement\nপরিমাপ"
+    },
+    {
+      "key": "p27.label.867",
+      "text": "Quantity\nসংখ্যা"
+    },
+    {
+      "key": "p27.label.868",
+      "text": "Per SFT\nপ্রতি বর্গফুট"
+    },
+    {
+      "key": "p27.label.869",
+      "text": "Total SFT\nমোট বর্গফুট"
+    },
+    {
+      "key": "p27.label.870",
+      "text": "Total Taka\nমোট টাকা"
+    },
+    {
+      "key": "p27.copy0.r0.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r0.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r1.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r2.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r3.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r4.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r5.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r6.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r7.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r8.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r9.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r10.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r11.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r12.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r13.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c0",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c1",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c2",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c3",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c4",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c5",
+      "text": ""
+    },
+    {
+      "key": "p27.copy0.r14.c6",
+      "text": ""
+    },
+    {
+      "key": "p27.label.871",
+      "text": "Total"
+    },
+    {
+      "key": "p27.copy0.total0",
+      "text": ""
+    },
+    {
+      "key": "p27.label.872",
+      "text": "Note: ................................................................................................"
+    },
+    {
+      "key": "p27.label.873",
+      "text": "Authorised Signature"
+    }
+  ]
+}

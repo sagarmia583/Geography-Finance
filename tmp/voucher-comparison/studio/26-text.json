@@ -1,0 +1,131 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [
+    "/voucher-assets/logos/suchi-entrance.png",
+    "/voucher-assets/logos/suchi-stage.png",
+    "/voucher-assets/logos/suchi-entrance.png",
+    "/voucher-assets/logos/suchi-stage.png",
+    "/voucher-assets/logos/suchi-entrance.png",
+    "/voucher-assets/logos/suchi-stage.png",
+    "/voucher-assets/logos/suchi-entrance.png",
+    "/voucher-assets/logos/suchi-stage.png"
+  ],
+  "page": 26,
+  "slots": [
+    {
+      "height": "148.089mm",
+      "left": "0mm",
+      "top": "0mm",
+      "width": "209.903mm"
+    },
+    {
+      "height": "147.412mm",
+      "left": "0mm",
+      "top": "149.274mm",
+      "width": "209.903mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p26.label.822",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p26.label.823",
+      "text": "সূচী ডেকোরেটর এন্ড ইভেন্ট পয়েন্ট"
+    },
+    {
+      "key": "p26.label.824",
+      "text": "প্রোঃ এক্স কাউন্সিলর আলহাজ্ব শাহীন আকন্দ"
+    },
+    {
+      "key": "p26.label.825",
+      "text": "এখানে ডেকোরেটর অনুষ্ঠানের যাবতীয় মালামাল, ক্যাটারিং, ইভেন্টের কাজ, কর্পোরেট ইভেন্ট, সাউন্ড সিস্টেম, লাইটিং,"
+    },
+    {
+      "key": "p26.label.826",
+      "text": "কাচ্চি বিরিয়ানীর বাবুর্চী পাওয়া যায় এবং পিকআপ ভাড়া দেওয়া হয়।"
+    },
+    {
+      "key": "p26.label.827",
+      "text": "স্টেডিয়াম মার্কেট ও ক্লাব রোড, টাঙ্গাইল।"
+    },
+    {
+      "key": "p26.label.828",
+      "text": "মোবাইল : ০১৭১১-১৫৮৩৬৫ (নিজ), ০১৭৭৮-৩৪৮৮৬৫, ০১৭৫৬-০৫৯৮৪০"
+    },
+    {
+      "key": "p26.label.836",
+      "text": "সূত্র :"
+    },
+    {
+      "key": "p26.copy0.ref",
+      "text": ""
+    },
+    {
+      "key": "p26.label.837",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p26.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p26.copy0.body",
+      "text": ""
+    },
+    {
+      "key": "p26.label.822",
+      "text": "বিসমিল্লাহির রাহমানির রাহিম"
+    },
+    {
+      "key": "p26.label.823",
+      "text": "সূচী ডেকোরেটর এন্ড ইভেন্ট পয়েন্ট"
+    },
+    {
+      "key": "p26.label.824",
+      "text": "প্রোঃ এক্স কাউন্সিলর আলহাজ্ব শাহীন আকন্দ"
+    },
+    {
+      "key": "p26.label.825",
+      "text": "এখানে ডেকোরেটর অনুষ্ঠানের যাবতীয় মালামাল, ক্যাটারিং, ইভেন্টের কাজ, কর্পোরেট ইভেন্ট, সাউন্ড সিস্টেম, লাইটিং,"
+    },
+    {
+      "key": "p26.label.826",
+      "text": "কাচ্চি বিরিয়ানীর বাবুর্চী পাওয়া যায় এবং পিকআপ ভাড়া দেওয়া হয়।"
+    },
+    {
+      "key": "p26.label.827",
+      "text": "স্টেডিয়াম মার্কেট ও ক্লাব রোড, টাঙ্গাইল।"
+    },
+    {
+      "key": "p26.label.828",
+      "text": "মোবাইল : ০১৭১১-১৫৮৩৬৫ (নিজ), ০১৭৭৮-৩৪৮৮৬৫, ০১৭৫৬-০৫৯৮৪০"
+    },
+    {
+      "key": "p26.label.836",
+      "text": "সূত্র :"
+    },
+    {
+      "key": "p26.copy0.ref",
+      "text": ""
+    },
+    {
+      "key": "p26.label.837",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p26.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p26.copy0.body",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "Native editable voucher templates 1–9. Source page 10 uses shared template 11 and is owned by another group.",
+  "file": "scripts/voucher-reference-01-10.json",
+  "totalCorrectionKeys": 96,
+  "proofreadGroups": [
+    "Ordinary Bengali spelling",
+    "English grammar and In Words",
+    "Punctuation and horizontal gaps",
+    "Explicit multiline contact/footer content"
+  ],
+  "confirmed": [
+    "All 96 correction keys exist in the generated native HTML.",
+    "Phone and address digits are retained.",
+    "Explicit line breaks are preserved in page 6 contacts and page 7 contacts and footer.",
+    "The user-requested আফ্রিদা ... স্টেশনারী business name and other business proper names are retained.",
+    "Both copies are corrected on templates 4, 8 and 9.",
+    "The generic English battery product description has corrected grammar, preserving every vehicle and product category."
+  ],
+  "uncertainty": [
+    "Page 5 second phone ০১৬৬৫-৫০৭৭৬৩ is unchanged. The earlier PDF audit could not confidently distinguish a middle digit; no contact digits were guessed."
+  ],
+  "rootQa": [
+    "Regenerate native HTML and CSS after all group agents finish.",
+    "Generic fitting of all leaf labels is needed so wider corrected text does not clip.",
+    "The three-line National contact, two-line Mohammodia phone and two-line Mohammodia footer must retain explicit breaks.",
+    "Short labels use a colon without preceding space; the central normalizer handles newly inserted source keys."
+  ]
+}

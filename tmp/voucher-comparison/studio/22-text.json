@@ -1,0 +1,101 @@
+{
+  "bounds": {
+    "h": 1122.515625,
+    "w": 793.6875,
+    "x": 415.65625,
+    "y": 72
+  },
+  "images": [
+    "/voucher-assets/logos/national.png",
+    "/voucher-assets/logos/national.png"
+  ],
+  "page": 22,
+  "slots": [
+    {
+      "height": "128.118mm",
+      "left": "0mm",
+      "top": "0mm",
+      "width": "166.907mm"
+    },
+    {
+      "height": "128.118mm",
+      "left": "0mm",
+      "top": "133.026mm",
+      "width": "166.907mm"
+    }
+  ],
+  "text": [
+    {
+      "key": "p6.label.137",
+      "text": "দোকান ফোন : ৫১০৬১\nবাসা ফোন : ৬৪৭২৭\nমোবা : ০১৭১০-৮৭৯৪০১"
+    },
+    {
+      "key": "p6.label.138",
+      "text": "ন্যাশনাল ইলেকট্রিক"
+    },
+    {
+      "key": "p6.label.139",
+      "text": "National Electric"
+    },
+    {
+      "key": "p6.label.140",
+      "text": "প্রোঃ মোঃ শাহানুর ইসলাম"
+    },
+    {
+      "key": "p6.label.141",
+      "text": "যাবতীয় বৈদ্যুতিক সরঞ্জাম পাইকারী ও খুচরা বিক্রেতা।"
+    },
+    {
+      "key": "p6.label.142",
+      "text": "নিরালা মোড়, টাঙ্গাইল।"
+    },
+    {
+      "key": "p6.label.143",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p6.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p6.copy0.body",
+      "text": ""
+    },
+    {
+      "key": "p6.label.137",
+      "text": "দোকান ফোন : ৫১০৬১\nবাসা ফোন : ৬৪৭২৭\nমোবা : ০১৭১০-৮৭৯৪০১"
+    },
+    {
+      "key": "p6.label.138",
+      "text": "ন্যাশনাল ইলেকট্রিক"
+    },
+    {
+      "key": "p6.label.139",
+      "text": "National Electric"
+    },
+    {
+      "key": "p6.label.140",
+      "text": "প্রোঃ মোঃ শাহানুর ইসলাম"
+    },
+    {
+      "key": "p6.label.141",
+      "text": "যাবতীয় বৈদ্যুতিক সরঞ্জাম পাইকারী ও খুচরা বিক্রেতা।"
+    },
+    {
+      "key": "p6.label.142",
+      "text": "নিরালা মোড়, টাঙ্গাইল।"
+    },
+    {
+      "key": "p6.label.143",
+      "text": "তারিখ :"
+    },
+    {
+      "key": "p6.copy0.date",
+      "text": ""
+    },
+    {
+      "key": "p6.copy0.body",
+      "text": ""
+    }
+  ]
+}

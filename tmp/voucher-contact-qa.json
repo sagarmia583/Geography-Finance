@@ -1,0 +1,848 @@
+{
+  "allPages": [
+    {
+      "page": 1,
+      "contacts": [
+        {
+          "base": "12px",
+          "clip": [
+            156,
+            16,
+            156.16000000000005,
+            16.200000000000003
+          ],
+          "content": "মোবাইল: ০১৭৫৩-১৫৫৩৭৯",
+          "font": "12px",
+          "key": "p1.label.1"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "contacts": [
+        {
+          "base": "10px",
+          "clip": [
+            127,
+            14,
+            126.8,
+            14.4
+          ],
+          "content": "মোবাইল: ০১৭১২-৬৯৫৭৬৮",
+          "font": "10px",
+          "key": "p2.label.20"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "contacts": [
+        {
+          "base": "18px",
+          "clip": [
+            494,
+            19,
+            494.24,
+            18.9
+          ],
+          "content": "মোবাইল: ০১৭২৮-১৭৫৮২২",
+          "font": "14px",
+          "key": "p3.label.31"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "contacts": [
+        {
+          "base": "8.6px",
+          "clip": [
+            273,
+            12,
+            338,
+            14
+          ],
+          "content": "New Bus Stand, Tangail. Mobile: 01718 647400, 01736 440077, 01963 924902",
+          "font": "8.6px",
+          "key": "p4.label.78"
+        },
+        {
+          "base": "8.6px",
+          "clip": [
+            273,
+            12,
+            338,
+            14
+          ],
+          "content": "New Bus Stand, Tangail. Mobile: 01718 647400, 01736 440077, 01963 924902",
+          "font": "8.6px",
+          "key": "p4.label.83"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "contacts": [
+        {
+          "base": "14px",
+          "clip": [
+            496,
+            16,
+            495.52,
+            16.200000000000003
+          ],
+          "content": "মোবাইল: ০১৭২৫-৬৫৬৩৮৯, ০১৬৬৫-৫০৭৭৬৩",
+          "font": "12px",
+          "key": "p5.label.123"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "contacts": [
+        {
+          "base": "15px",
+          "clip": [
+            156,
+            50,
+            156.2,
+            49.599999999999994
+          ],
+          "content": "দোকান ফোন: ৫১০৬১বাসা ফোন: ৬৪৭২৭মোবাইল: ০১৭১০-৮৭৯৪০১",
+          "font": "12.4707px",
+          "key": "p6.label.137"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "contacts": [
+        {
+          "base": "13px",
+          "clip": [
+            132,
+            30,
+            131.83999999999995,
+            29.92
+          ],
+          "content": "মোবাইল: 01731-20942001628-946635",
+          "font": "11.2773px",
+          "key": "p7.label.145"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "contacts": [
+        {
+          "base": "22px",
+          "clip": [
+            146,
+            44,
+            146,
+            44
+          ],
+          "content": "01792-29144801881-189310",
+          "font": "21.6514px",
+          "key": "p8.label.168"
+        },
+        {
+          "base": "22px",
+          "clip": [
+            146,
+            44,
+            146,
+            44
+          ],
+          "content": "01792-29144801881-189310",
+          "font": "21.6514px",
+          "key": "p8.label.175"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "contacts": [
+        {
+          "base": "11px",
+          "clip": [
+            497,
+            14,
+            496.48,
+            13.5
+          ],
+          "content": "ক্যাশ মেমো/বিল • ফোন: ০৯২১-৬৩২৩৩, ৬২৬০৮",
+          "font": "10px",
+          "key": "p9.label.208"
+        },
+        {
+          "base": "11px",
+          "clip": [
+            497,
+            14,
+            496.48,
+            13.5
+          ],
+          "content": "ক্যাশ মেমো/বিল • ফোন: ০৯২১-৬৩২৩৩, ৬২৬০৮",
+          "font": "10px",
+          "key": "p9.label.213"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "contacts": [
+        {
+          "base": "21px",
+          "clip": [
+            493,
+            22,
+            493.28,
+            21.6
+          ],
+          "content": "ফোন: ০৯২১-৬১৩৬৩",
+          "font": "16px",
+          "key": "p11.label.279"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "contacts": [
+        {
+          "base": "21px",
+          "clip": [
+            493,
+            22,
+            493.28,
+            21.6
+          ],
+          "content": "ফোন: ০৯২১-৬১৩৬৩",
+          "font": "16px",
+          "key": "p11.label.279"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "contacts": [
+        {
+          "base": "11px",
+          "clip": [
+            361,
+            15,
+            500,
+            17
+          ],
+          "content": "বিকাশ: ০১৭১৬-৬৫১৬৫০, মোবাইল: ০১৭১২-১৫৯৫০৩, ০১৭১২-৮৮১৬৬৬, ০১৭১১-৯৫২৫০৫",
+          "font": "11px",
+          "key": "p12.label.343"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "contacts": [
+        {
+          "base": "19px",
+          "clip": [
+            278,
+            22,
+            500,
+            22
+          ],
+          "content": "মোবাইল: ০১৬৮৬-৫৩৩৫৬৬, ০১৭০১-৩৩৮৩৮৩",
+          "font": "16.2963px",
+          "key": "p13.label.353"
+        },
+        {
+          "base": "19px",
+          "clip": [
+            278,
+            22,
+            500,
+            22
+          ],
+          "content": "মোবাইল: ০১৬৮৬-৫৩৩৫৬৬, ০১৭০১-৩৩৮৩৮৩",
+          "font": "16.2963px",
+          "key": "p13.label.358"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "contacts": [
+        {
+          "base": "12px",
+          "clip": [
+            306,
+            16,
+            500,
+            18
+          ],
+          "content": "Mobile: 01625-636805, 01928-828927 ► hpsonjay@gmail.com",
+          "font": "12px",
+          "key": "p14.label.447"
+        },
+        {
+          "base": "12px",
+          "clip": [
+            306,
+            16,
+            500,
+            18
+          ],
+          "content": "Mobile: 01625-636805, 01928-828927 ► hpsonjay@gmail.com",
+          "font": "12px",
+          "key": "p14.label.457"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "contacts": [
+        {
+          "base": "13px",
+          "clip": [
+            442,
+            17,
+            500,
+            17
+          ],
+          "content": "পাঁচ আনী বাজার, টাঙ্গাইল। ফোন: ০১৭১৪-৫৯৪০৮০, মোবাইল: ০১৭৫১-৬১৪০১২, ০১৭৭৭-৪২৩০৭০",
+          "font": "12.5926px",
+          "key": "p16.label.492"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "contacts": [
+        {
+          "base": "13px",
+          "clip": [
+            442,
+            17,
+            500,
+            17
+          ],
+          "content": "পাঁচ আনী বাজার, টাঙ্গাইল। ফোন: ০১৭১৪-৫৯৪০৮০, মোবাইল: ০১৭৫১-৬১৪০১২, ০১৭৭৭-৪২৩০৭০",
+          "font": "12.5926px",
+          "key": "p16.label.492"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "contacts": [
+        {
+          "base": "17px",
+          "clip": [
+            212,
+            18,
+            500,
+            18
+          ],
+          "content": "প্রয়োজনে: ০৯২১-৬২৮৮৫, ০১৭৮০-৪৫২৭১০",
+          "font": "13.3333px",
+          "key": "p17.label.510"
+        },
+        {
+          "base": "17px",
+          "clip": [
+            212,
+            18,
+            500,
+            18
+          ],
+          "content": "প্রয়োজনে: ০৯২১-৬২৮৮৫, ০১৭৮০-৪৫২৭১০",
+          "font": "13.3333px",
+          "key": "p17.label.516"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "contacts": [
+        {
+          "base": "13px",
+          "clip": [
+            144,
+            18,
+            143.83999999999995,
+            31.92
+          ],
+          "content": "মোবাইল: ০১৭১৬-১২০৩০০",
+          "font": "13px",
+          "key": "p18.label.583"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "contacts": [
+        {
+          "base": "17px",
+          "clip": [
+            190,
+            19,
+            189.56,
+            18.9
+          ],
+          "content": "মোবাইল: 01747-490904",
+          "font": "14px",
+          "key": "p19.label.598"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "contacts": [
+        {
+          "base": "14px",
+          "clip": [
+            151,
+            32,
+            150.51999999999998,
+            31.76
+          ],
+          "content": "01686-34685301763-517839",
+          "font": "12.0322px",
+          "key": "p20.label.613"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "contacts": [
+        {
+          "base": "14px",
+          "clip": [
+            209,
+            16,
+            363,
+            16
+          ],
+          "content": "পার্ক বাজার, টাঙ্গাইল। মোবাইল: ০১৭৪২-৬৩৫১২০",
+          "font": "11.8519px",
+          "key": "p21.label.652"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "contacts": [
+        {
+          "base": "15px",
+          "clip": [
+            156,
+            50,
+            156.2,
+            49.599999999999994
+          ],
+          "content": "দোকান ফোন: ৫১০৬১বাসা ফোন: ৬৪৭২৭মোবাইল: ০১৭১০-৮৭৯৪০১",
+          "font": "12.4707px",
+          "key": "p6.label.137"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "contacts": [
+        {
+          "base": "16px",
+          "clip": [
+            239,
+            17,
+            500,
+            17
+          ],
+          "content": "মোবাইল: ০১৫৫২-৪৩৭১২৭, হুজুর: ০১৭৩০-৬৫০৮০০",
+          "font": "12.5926px",
+          "key": "p23.label.724"
+        },
+        {
+          "base": "16px",
+          "clip": [
+            239,
+            17,
+            500,
+            17
+          ],
+          "content": "মোবাইল: ০১৫৫২-৪৩৭১২৭, হুজুর: ০১৭৩০-৬৫০৮০০",
+          "font": "12.5926px",
+          "key": "p23.label.730"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "contacts": [
+        {
+          "base": "14px",
+          "clip": [
+            121,
+            38,
+            120.52,
+            40.760000000000005
+          ],
+          "content": "০১৭৬৮ ৪৭ ৯১ ৩৭০১৯৭৮ ৪৭ ৯১ ৩৭",
+          "font": "14px",
+          "key": "p24.label.804"
+        },
+        {
+          "base": "11.5px",
+          "clip": [
+            134,
+            14,
+            174,
+            14
+          ],
+          "content": "E-mail: alif.art1900@gmail.com",
+          "font": "10.3704px",
+          "key": "p24.label.805"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "contacts": [
+        {
+          "base": "16px",
+          "clip": [
+            239,
+            17,
+            500,
+            17
+          ],
+          "content": "মোবাইল: ০১৫৫২-৪৩৭১২৭, হুজুর: ০১৭৩০-৬৫০৮০০",
+          "font": "12.5926px",
+          "key": "p23.label.724"
+        },
+        {
+          "base": "16px",
+          "clip": [
+            239,
+            17,
+            500,
+            17
+          ],
+          "content": "মোবাইল: ০১৫৫২-৪৩৭১২৭, হুজুর: ০১৭৩০-৬৫০৮০০",
+          "font": "12.5926px",
+          "key": "p23.label.730"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "contacts": [
+        {
+          "base": "14px",
+          "clip": [
+            364,
+            19,
+            500,
+            20
+          ],
+          "content": "মোবাইল: ০১৭১১-১৫৮৩৬৫ (নিজ), ০১৭৭৮-৩৪৮৮৬৫, ০১৭৫৬-০৫৯৮৪০",
+          "font": "14px",
+          "key": "p26.label.828"
+        },
+        {
+          "base": "14px",
+          "clip": [
+            364,
+            19,
+            500,
+            20
+          ],
+          "content": "মোবাইল: ০১৭১১-১৫৮৩৬৫ (নিজ), ০১৭৭৮-৩৪৮৮৬৫, ০১৭৫৬-০৫৯৮৪০",
+          "font": "14px",
+          "key": "p26.label.835"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "contacts": [
+        {
+          "base": "11px",
+          "clip": [
+            191,
+            85,
+            190.48,
+            85.24000000000001
+          ],
+          "content": "● East Adalat Para, Bajitpur Road, Tangail.● 02997753336● 01795-900 915● rangdhanusign7@gmail.com● Rangdhanu Sign Tangail● www.rangdhanusign.com",
+          "font": "10.5312px",
+          "key": "p27.label.846"
+        },
+        {
+          "base": "11px",
+          "clip": [
+            191,
+            85,
+            190.48,
+            85.24000000000001
+          ],
+          "content": "● East Adalat Para, Bajitpur Road, Tangail.● 02997753336● 01795-900 915● rangdhanusign7@gmail.com● Rangdhanu Sign Tangail● www.rangdhanusign.com",
+          "font": "10.5312px",
+          "key": "p27.label.856"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "contacts": [
+        {
+          "base": "13px",
+          "clip": [
+            442,
+            17,
+            500,
+            17
+          ],
+          "content": "পাঁচ আনী বাজার, টাঙ্গাইল। ফোন: ০১৭১৪-৫৯৪০৮০, মোবাইল: ০১৭৫১-৬১৪০১২, ০১৭৭৭-৪২৩০৭০",
+          "font": "12.5926px",
+          "key": "p16.label.492"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "contacts": [
+        {
+          "base": "22px",
+          "clip": [
+            146,
+            44,
+            146,
+            44
+          ],
+          "content": "01792-29144801881-189310",
+          "font": "21.6514px",
+          "key": "p8.label.168"
+        },
+        {
+          "base": "22px",
+          "clip": [
+            146,
+            44,
+            146,
+            44
+          ],
+          "content": "01792-29144801881-189310",
+          "font": "21.6514px",
+          "key": "p8.label.175"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "contacts": [
+        {
+          "base": "15px",
+          "clip": [
+            495,
+            19,
+            495.2000000000001,
+            18.9
+          ],
+          "content": "মোবাইল: 01784-545706",
+          "font": "14px",
+          "key": "p30.label.895"
+        },
+        {
+          "base": "15px",
+          "clip": [
+            495,
+            19,
+            495.2000000000001,
+            18.9
+          ],
+          "content": "মোবাইল: 01784-545706",
+          "font": "14px",
+          "key": "p30.label.903"
+        }
+      ]
+    }
+  ],
+  "phoneZoom": [
+    {
+      "page": "8",
+      "zoom": "25",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.999881035925455,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000101374108738,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "8",
+      "zoom": "100",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "8",
+      "zoom": "200",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "8",
+      "zoom": "100",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "29",
+      "zoom": "25",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.999881035925455,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000101374108738,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "29",
+      "zoom": "100",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "29",
+      "zoom": "200",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "page": "29",
+      "zoom": "100",
+      "headers": [
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 3.9999528147266687,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.168",
+          "lines": 2
+        },
+        {
+          "boxFits": true,
+          "font": "21px",
+          "gap": 4.000029375451959,
+          "icon": "/voucher-assets/logos/barek-phone.png",
+          "key": "p8.label.175",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}
