@@ -25,6 +25,28 @@ for (const key of [
 }
 
 export default defineConfig({
+  vite: {
+    environments: {
+      ssr: {
+        build: {
+          rolldownOptions: {
+            output: {
+              codeSplitting: false,
+            },
+          },
+        },
+      },
+      nitro: {
+        build: {
+          rolldownOptions: {
+            output: {
+              codeSplitting: false,
+            },
+          },
+        },
+      },
+    },
+  },
   tanstackStart: {
     ssr: false,
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
